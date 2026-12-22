@@ -1,0 +1,12 @@
+{
+  "name": "marvel-watch-planner",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "node --test planner.test.js",
+    "ratings": "python3 scripts/ratings.py && npm run offline",
+    "offline": "node scripts/offline.js",
+    "practice": "clang++ -std=c++17 -Wall practice/01-runtime.cpp -o practice/runner && ./practice/runner"
+  }
+}

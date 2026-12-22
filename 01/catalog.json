@@ -1,0 +1,1226 @@
+{
+  "doomSeasons": [
+    {"id":"loki-s1","title":"Loki · Season 1","year":2021,"fullBefore":"widow","cover":"loki","selection":"2021 · 6 episodes","minutes":285,"teams":["Multiverse","Avengers"],"characters":["Loki","Mobius","Sylvie","TVA"],"why":"Follow Loki after the Avengers’ time heist and learn how the TVA handles branching timelines."},
+    {"id":"loki-s2","title":"Loki · Season 2","year":2023,"fullBefore":"marvels","cover":"loki","selection":"2023 · 6 episodes","minutes":309,"teams":["Multiverse","Avengers"],"characters":["Loki","Sylvie","Mobius","Ouroboros","TVA"],"why":"See why the survival of many timelines depends on the choices Loki and his allies make."}
+  ],
+  "titles": {
+    "endgame": {"title": "Avengers: Endgame", "year": 2019, "minutes": 181, "imdb": "tt4154796"},
+    "dpw": {"title": "Deadpool & Wolverine", "year": 2024, "minutes": 128, "imdb": "tt6263850"},
+    "nwh": {"title": "Spider-Man: No Way Home", "year": 2021, "minutes": 148, "imdb": "tt10872600"},
+    "loki": {"title": "Loki", "episode": "S1 E1 · Glorious Purpose", "year": 2021, "minutes": 53, "imdb": "tt10161330"},
+    "dp2": {"title": "Deadpool 2", "year": 2018, "minutes": 119, "imdb": "tt5463162"},
+    "ffh": {"title": "Spider-Man: Far From Home", "year": 2019, "minutes": 129, "imdb": "tt6320628"},
+    "doom": {"title": "Avengers: Doomsday", "year": 2026, "minutes": 152, "imdb": "tt21357150"},
+    "brandnew": {"title": "Spider-Man: Brand New Day", "year": 2026, "minutes": 145, "imdb": "tt22084616"},
+    "kill": {"title": "The Punisher: One Last Kill", "year": 2026, "minutes": 51, "imdb": "tt36042156", "start": "Frank Castle’s earlier TV appearances add background, but no previous Punisher film is required."},
+    "firststeps": {"title": "The Fantastic Four: First Steps", "year": 2025, "minutes": 115, "imdb": "tt10676052", "start": "This Fantastic Four story takes place on its own Earth. You can skip the earlier adaptations."},
+    "bolts": {"title": "Thunderbolts*", "year": 2025, "minutes": 127, "imdb": "tt20969586"},
+    "brave": {"title": "Captain America: Brave New World", "year": 2025, "minutes": 119, "imdb": "tt14513804"},
+    "kraven": {"title": "Kraven the Hunter", "year": 2024, "minutes": 127, "imdb": "tt8790086", "start": "Sergei Kravinoff’s origin stands on its own. The Venom films aren’t required."},
+    "venom3": {"title": "Venom: The Last Dance", "year": 2024, "minutes": 109, "imdb": "tt16366836"},
+    "web": {"title": "Madame Web", "year": 2024, "minutes": 117, "imdb": "tt11057302", "start": "Cassandra Webb’s story starts here, years before Peter Parker becomes Spider-Man."},
+    "marvels": {"title": "The Marvels", "year": 2023, "minutes": 105, "imdb": "tt10676048"},
+    "across": {"title": "Spider-Man: Across the Spider-Verse", "year": 2023, "minutes": 140, "imdb": "tt9362722"},
+    "gotg3": {"title": "Guardians of the Galaxy Vol. 3", "year": 2023, "minutes": 150, "imdb": "tt6791350"},
+    "quantum": {"title": "Ant-Man and the Wasp: Quantumania", "year": 2023, "minutes": 125, "imdb": "tt10954600"},
+    "wakanda": {"title": "Black Panther: Wakanda Forever", "year": 2022, "minutes": 162, "imdb": "tt9114286"},
+    "love": {"title": "Thor: Love and Thunder", "year": 2022, "minutes": 119, "imdb": "tt10648342"},
+    "madness": {"title": "Doctor Strange in the Multiverse of Madness", "year": 2022, "minutes": 126, "imdb": "tt9419884"},
+    "morbius": {"title": "Morbius", "year": 2022, "minutes": 105, "imdb": "tt5108870", "start": "Michael Morbius’s experiment introduces his powers and their cost."},
+    "wolf": {"title": "Werewolf by Night", "year": 2022, "minutes": 55, "imdb": "tt15318872", "start": "The hunters and their mysterious competition are introduced in this special."},
+    "holiday": {"title": "The Guardians of the Galaxy Holiday Special", "year": 2022, "minutes": 45, "imdb": "tt13623136"},
+    "eternals": {"title": "Eternals", "year": 2021, "minutes": 156, "imdb": "tt9032400"},
+    "venom2": {"title": "Venom: Let There Be Carnage", "year": 2021, "minutes": 97, "imdb": "tt7097896"},
+    "shang": {"title": "Shang-Chi and the Legend of the Ten Rings", "year": 2021, "minutes": 132, "imdb": "tt9376612"},
+    "widow": {"title": "Black Widow", "year": 2021, "minutes": 134, "imdb": "tt3480822"},
+    "mutants": {"title": "The New Mutants", "year": 2020, "minutes": 94, "imdb": "tt4682266", "start": "The film introduces a new group of young mutants. You can start with them."},
+    "phoenix": {"title": "Dark Phoenix", "year": 2019, "minutes": 114, "imdb": "tt6565702"},
+    "carol": {"title": "Captain Marvel", "year": 2019, "minutes": 124, "imdb": "tt4154664", "start": "Carol’s adventure takes place in the 1990s and introduces her history with Nick Fury."},
+    "into": {"title": "Spider-Man: Into the Spider-Verse", "year": 2018, "minutes": 117, "imdb": "tt4633694", "start": "Start here for Miles Morales. The live-action Spider-Man movies follow different versions of Peter."},
+    "venom": {"title": "Venom", "year": 2018, "minutes": 112, "imdb": "tt1270797", "start": "This is Eddie Brock’s first adventure in his own film series."},
+    "wasp": {"title": "Ant-Man and the Wasp", "year": 2018, "minutes": 119, "imdb": "tt5095030"},
+    "panther": {"title": "Black Panther", "year": 2018, "minutes": 135, "imdb": "tt1825683"},
+    "rising": {"title": "Marvel Rising: Secret Warriors", "year": 2018, "minutes": 80, "imdb": "tt7728344", "start": "This film introduces the Secret Warriors and how they work together."},
+    "infinity": {"title": "Avengers: Infinity War", "year": 2018, "minutes": 149, "imdb": "tt4154756"},
+    "ragnarok": {"title": "Thor: Ragnarok", "year": 2017, "minutes": 131, "imdb": "tt3501632"},
+    "gotg2": {"title": "Guardians of the Galaxy Vol. 2", "year": 2017, "minutes": 137, "imdb": "tt3896198"},
+    "logan": {"title": "Logan", "year": 2017, "minutes": 137, "imdb": "tt3315342"},
+    "home": {"title": "Spider-Man: Homecoming", "year": 2017, "minutes": 133, "imdb": "tt2250912"},
+    "strange": {"title": "Doctor Strange", "year": 2016, "minutes": 115, "imdb": "tt1211837", "start": "Stephen Strange learns the rules of magic as you do."},
+    "apocalypse": {"title": "X-Men: Apocalypse", "year": 2016, "minutes": 144, "imdb": "tt3385516"},
+    "monsters": {"title": "Hulk: Where Monsters Dwell", "year": 2016, "minutes": 75, "imdb": "tt6173902", "start": "Hulk and Doctor Strange team up for a self-contained Halloween adventure."},
+    "civil": {"title": "Captain America: Civil War", "year": 2016, "minutes": 147, "imdb": "tt3498820"},
+    "dp": {"title": "Deadpool", "year": 2016, "minutes": 108, "imdb": "tt1431045", "start": "Wade’s first solo film introduces his origin and his corner of the X-Men universe."},
+    "four15": {"title": "Fantastic Four", "year": 2015, "minutes": 100, "imdb": "tt1502712", "start": "This reboot introduces a new team and has its own origin story."},
+    "ant": {"title": "Ant-Man", "year": 2015, "minutes": 117, "imdb": "tt0478970", "start": "Scott Lang learns the ropes from Hank Pym. Earlier Avengers movies are optional background."},
+    "ultron": {"title": "Avengers: Age of Ultron", "year": 2015, "minutes": 141, "imdb": "tt2395427"},
+    "frost": {"title": "Marvel Super Hero Adventures: Frost Fight!", "year": 2015, "minutes": 73, "imdb": "tt5272052", "start": "The Avengers’ holiday mission works as a standalone adventure."},
+    "gotg": {"title": "Guardians of the Galaxy", "year": 2014, "minutes": 121, "imdb": "tt2015381", "start": "This is the first time these five Guardians meet."},
+    "days": {"title": "X-Men: Days of Future Past", "year": 2014, "minutes": 132, "imdb": "tt1877832"},
+    "amazing2": {"title": "The Amazing Spider-Man 2", "year": 2014, "minutes": 141, "imdb": "tt1872181"},
+    "winter": {"title": "Captain America: The Winter Soldier", "year": 2014, "minutes": 136, "imdb": "tt1843866"},
+    "confidential": {"title": "Avengers Confidential: Black Widow & Punisher", "year": 2014, "minutes": 83, "imdb": "tt3482378"},
+    "united": {"title": "Iron Man & Captain America: Heroes United", "year": 2014, "minutes": 71, "imdb": "tt3911200"},
+    "darkworld": {"title": "Thor: The Dark World", "year": 2013, "minutes": 112, "imdb": "tt1981115"},
+    "wolverine": {"title": "The Wolverine", "year": 2013, "minutes": 126, "imdb": "tt1430132"},
+    "iron3": {"title": "Iron Man 3", "year": 2013, "minutes": 130, "imdb": "tt1300854"},
+    "techno": {"title": "Iron Man: Rise of Technovore", "year": 2013, "minutes": 88, "imdb": "tt2654124", "start": "Tony Stark’s anime adventure tells a self-contained story."},
+    "heroes": {"title": "Iron Man & Hulk: Heroes United", "year": 2013, "minutes": 71, "imdb": "tt3221698", "start": "This animated team-up introduces the partnership between Iron Man and Hulk."},
+    "avengers": {"title": "The Avengers", "year": 2012, "minutes": 143, "imdb": "tt0848228"},
+    "amazing": {"title": "The Amazing Spider-Man", "year": 2012, "minutes": 136, "imdb": "tt0948470", "start": "This is Andrew Garfield’s first turn as Peter Parker in a separate continuity."},
+    "rider2": {"title": "Ghost Rider: Spirit of Vengeance", "year": 2011, "minutes": 96, "imdb": "tt1071875"},
+    "cap": {"title": "Captain America: The First Avenger", "year": 2011, "minutes": 124, "imdb": "tt0458339", "start": "Steve Rogers’ story begins during World War II, long before the modern Avengers."},
+    "firstclass": {"title": "X-Men: First Class", "year": 2011, "minutes": 132, "imdb": "tt1270798", "start": "This prequel goes back to the beginning of Xavier and Magneto’s friendship."},
+    "thor": {"title": "Thor", "year": 2011, "minutes": 115, "imdb": "tt0800369", "start": "Thor’s first solo film introduces Asgard and the family that rules it."},
+    "asgard": {"title": "Thor: Tales of Asgard", "year": 2011, "minutes": 77, "imdb": "tt1667903", "start": "This animated adventure follows a young Thor and Loki before their familiar exploits."},
+    "iron2": {"title": "Iron Man 2", "year": 2010, "minutes": 124, "imdb": "tt1228705"},
+    "planet": {"title": "Planet Hulk", "year": 2010, "minutes": 81, "imdb": "tt1483025", "start": "The film introduces the world of Sakaar through Hulk’s arrival."},
+    "origins": {"title": "X-Men Origins: Wolverine", "year": 2009, "minutes": 107, "imdb": "tt0458525"},
+    "versus": {"title": "Hulk Vs.", "year": 2009, "minutes": 78, "imdb": "tt1325753", "start": "Two standalone matchups pit Hulk against Wolverine and Thor."},
+    "warzone": {"title": "Punisher: War Zone", "year": 2008, "minutes": 102, "imdb": "tt0450314", "start": "This is a separate take on Frank Castle. The earlier Punisher films follow different versions."},
+    "incredible": {"title": "The Incredible Hulk", "year": 2008, "minutes": 114, "imdb": "tt0800080", "start": "This version of Bruce Banner has a separate continuity from the 2003 film."},
+    "iron": {"title": "Iron Man", "year": 2008, "minutes": 126, "imdb": "tt0371746", "start": "This is where the Marvel Cinematic Universe began."},
+    "next": {"title": "Next Avengers: Heroes of Tomorrow", "year": 2008, "minutes": 78, "imdb": "tt1259998"},
+    "surfer": {"title": "Fantastic Four: Rise of the Silver Surfer", "year": 2007, "minutes": 92, "imdb": "tt0486576"},
+    "spider3": {"title": "Spider-Man 3", "year": 2007, "minutes": 139, "imdb": "tt0413300"},
+    "rider": {"title": "Ghost Rider", "year": 2007, "minutes": 114, "imdb": "tt0259324", "start": "Johnny Blaze’s first movie explains his connection to the Spirit of Vengeance."},
+    "invincible": {"title": "The Invincible Iron Man", "year": 2007, "minutes": 83, "imdb": "tt0903135", "start": "This animated origin story predates the live-action Iron Man films."},
+    "sorcerer": {"title": "Doctor Strange", "year": 2007, "minutes": 76, "imdb": "tt0910865", "start": "This animated adaptation follows Stephen Strange’s first steps into magic."},
+    "laststand": {"title": "X-Men: The Last Stand", "year": 2006, "minutes": 104, "imdb": "tt0376994"},
+    "ultimate": {"title": "Ultimate Avengers: The Movie", "year": 2006, "minutes": 72, "imdb": "tt0491703", "start": "This animated Avengers team begins here in its own universe."},
+    "ultimate2": {"title": "Ultimate Avengers 2", "year": 2006, "minutes": 73, "imdb": "tt0803093"},
+    "four": {"title": "Fantastic Four", "year": 2005, "minutes": 125, "imdb": "tt0120667", "start": "This is the first adventure for this version of the Fantastic Four."},
+    "elektra": {"title": "Elektra", "year": 2005, "minutes": 97, "imdb": "tt0357277"},
+    "manthing": {"title": "Man-Thing", "year": 2005, "minutes": 97, "imdb": "tt0290747", "start": "Start in the Louisiana swamp. The story introduces the local legend as it unfolds."},
+    "blade3": {"title": "Blade: Trinity", "year": 2004, "minutes": 113, "imdb": "tt0359013"},
+    "punisher": {"title": "The Punisher", "year": 2004, "minutes": 124, "imdb": "tt0330793", "start": "Thomas Jane’s Frank Castle gets his own origin story here."},
+    "spider2": {"title": "Spider-Man 2", "year": 2004, "minutes": 127, "imdb": "tt0316654"},
+    "hulk": {"title": "Hulk", "year": 2003, "minutes": 138, "imdb": "tt0286716", "start": "Ang Lee’s version of Bruce Banner stands apart from the Avengers films."},
+    "x2": {"title": "X2", "year": 2003, "minutes": 133, "imdb": "tt0290334"},
+    "daredevil": {"title": "Daredevil", "year": 2003, "minutes": 103, "imdb": "tt0287978", "start": "Meet Matt Murdock in his own version of Hell’s Kitchen."},
+    "blade2": {"title": "Blade II", "year": 2002, "minutes": 117, "imdb": "tt0187738"},
+    "spider": {"title": "Spider-Man", "year": 2002, "minutes": 121, "imdb": "tt0145487", "start": "Start here for Tobey Maguire’s Spider-Man trilogy."},
+    "xmen": {"title": "X-Men", "year": 2000, "minutes": 104, "imdb": "tt0120903", "start": "This is the first film in the X-Men series. Logan meets the team alongside you."},
+    "blade": {"title": "Blade", "year": 1998, "minutes": 121, "imdb": "tt0120611", "start": "The first Blade film introduces its own world of vampire hunters."},
+    "fury": {"title": "Nick Fury: Agent of S.H.I.E.L.D.", "year": 1998, "minutes": 91, "imdb": "tt0119781", "start": "This version of Nick Fury predates the Marvel Cinematic Universe."},
+    "generation": {"title": "Generation X", "year": 1996, "minutes": 87, "imdb": "tt0116401", "start": "Meet a new class of mutants in this standalone TV pilot."},
+    "cap90": {"title": "Captain America", "year": 1990, "minutes": 97, "imdb": "tt0103923", "start": "This adaptation tells its own version of Steve Rogers’ origin."},
+    "death": {"title": "The Death of the Incredible Hulk", "year": 1990, "minutes": 95, "imdb": "tt0099387"},
+    "punisher89": {"title": "The Punisher", "year": 1989, "minutes": 89, "imdb": "tt0098141", "start": "Dolph Lundgren’s Frank Castle has his own story, separate from the later films."},
+    "trial": {"title": "The Trial of the Incredible Hulk", "year": 1989, "minutes": 95, "imdb": "tt0098512"},
+    "returns": {"title": "The Incredible Hulk Returns", "year": 1988, "minutes": 94, "imdb": "tt0095368", "start": "This follows the TV series, but you can start here with David Banner’s search for a cure."},
+    "howard": {"title": "Howard the Duck", "year": 1986, "minutes": 110, "imdb": "tt0091225", "start": "This trip from Duckworld to Cleveland stands on its own."},
+    "cap79": {"title": "Captain America", "year": 1979, "minutes": 97, "imdb": "tt0078937", "start": "The first of the two 1979 TV movies introduces this version of Steve Rogers."},
+    "cap792": {"title": "Captain America II: Death Too Soon", "year": 1979, "minutes": 88, "imdb": "tt0078938"},
+    "strange78": {"title": "Dr. Strange", "year": 1978, "minutes": 93, "imdb": "tt0077469", "start": "This TV adaptation introduces its own version of Stephen Strange."},
+    "visionquest": {"title": "VisionQuest", "year": 2026, "series": "Live action", "episodes": 8, "imdb": "tt23112594", "intro": "Follow Vision’s story through WandaVision before starting this chapter."},
+    "noir": {"title": "Spider-Noir", "year": 2026, "series": "Live action", "episodes": 8, "imdb": "tt30460310", "intro": "This is a separate Spider-Man story set in 1930s New York. Start here with Ben Reilly."},
+    "wonderman": {"title": "Wonder Man", "year": 2026, "series": "Live action", "episodes": 8, "imdb": "tt21066182", "intro": "Meet Simon Williams as he tries to land a superhero role. Trevor Slattery’s earlier appearances are optional."},
+    "ironheart": {"title": "Ironheart", "year": 2025, "series": "Live action", "episodes": 6, "imdb": "tt13623126", "intro": "Start with Riri’s time in Wakanda before following her back to Chicago."},
+    "bornagain": {"title": "Daredevil: Born Again", "year": 2025, "series": "Live action", "episodes": 17, "imdb": "tt18923754", "intro": "Start with Matt Murdock’s original series for his history with Fisk. The Defenders takes place between seasons two and three."},
+    "zombies": {"title": "Marvel Zombies", "year": 2025, "series": "Animation", "episodes": 4, "imdb": "tt16027014", "intro": "Start with the zombie branch of What If…? before joining the survivors."},
+    "eyes": {"title": "Eyes of Wakanda", "year": 2025, "series": "Animation", "episodes": 4, "imdb": "tt13968252", "start": "These stories follow Wakandan agents across history. The Black Panther films offer optional background."},
+    "ironfriends": {"title": "Iron Man and His Awesome Friends", "year": 2025, "series": "Animation", "episodes": 37, "imdb": "tt33997565", "start": "Meet young Tony, Riri and Amadeus in their own animated world."},
+    "friendly": {"title": "Your Friendly Neighborhood Spider-Man", "year": 2025, "series": "Animation", "episodes": 10, "imdb": "tt16027074", "start": "This Peter Parker follows a different path through high school. Start with the first episode."},
+    "meetiron": {"title": "Meet Iron Man and His Awesome Friends", "year": 2025, "series": "Shorts", "episodes": 20, "imdb": "tt37452743", "start": "These shorts introduce the young inventors and their suits before the main series."},
+    "tails": {"title": "LEGO Marvel Avengers: Strange Tails", "year": 2025, "series": "Animation", "episodes": 2, "imdb": "tt38692893", "start": "Hawkeye and the Avengers tackle a new LEGO adventure. Earlier LEGO stories are optional."},
+    "agatha": {"title": "Agatha All Along", "year": 2024, "series": "Live action", "episodes": 9, "imdb": "tt15571732", "intro": "Meet Agatha in Westview first. Her new journey builds on WandaVision."},
+    "echo": {"title": "Echo", "year": 2024, "series": "Live action", "episodes": 5, "imdb": "tt13966962", "intro": "Follow Maya’s introduction in Hawkeye before her return home."},
+    "x97": {"title": "X-Men '97", "year": 2024, "series": "Animation", "episodes": 19, "imdb": "tt16026746", "intro": "Return to the 1990s animated continuity. The original series introduces the team and their relationships."},
+    "secretinvasion": {"title": "Secret Invasion", "year": 2023, "series": "Live action", "episodes": 6, "imdb": "tt13157618", "intro": "Start with Fury’s first meeting with the Skrulls."},
+    "moongirl": {"title": "Moon Girl and Devil Dinosaur", "year": 2023, "series": "Animation", "episodes": 41, "imdb": "tt8041658", "start": "Meet Lunella and her prehistoric partner on the Lower East Side."},
+    "mpower": {"title": "MPower", "year": 2023, "series": "Documentary", "episodes": 4, "imdb": "tt26901868", "start": "Watch profiles of Marvel’s women on screen and behind the camera. The episodes discuss events from their films."},
+    "voices": {"title": "Voices Rising: The Music of Wakanda Forever", "year": 2023, "series": "Documentary", "episodes": 3, "imdb": "tt26345409", "intro": "Watch Wakanda Forever before exploring how the filmmakers built its soundtrack."},
+    "shehulk": {"title": "She-Hulk: Attorney at Law", "year": 2022, "series": "Live action", "episodes": 9, "imdb": "tt10857160", "intro": "Jennifer Walters explains her own origin. Bruce Banner’s earlier adventures are optional."},
+    "msmarvel": {"title": "Ms. Marvel", "year": 2022, "series": "Live action", "episodes": 6, "imdb": "tt10857164", "intro": "Start in Jersey City with Kamala Khan. Her love of Captain Marvel makes more sense with Carol’s origin, but it’s optional."},
+    "moonknight": {"title": "Moon Knight", "year": 2022, "series": "Live action", "episodes": 6, "imdb": "tt10234724", "start": "Steven Grant is figuring things out alongside you. No other Marvel story is needed."},
+    "groot": {"title": "I Am Groot", "year": 2022, "series": "Animation", "episodes": 10, "imdb": "tt13623148", "start": "These short adventures work on their own. Look for details from Groot’s time with the Guardians."},
+    "hawkeye": {"title": "Hawkeye", "year": 2021, "series": "Live action", "episodes": 6, "imdb": "tt10160804", "intro": "See what Clint is carrying from Endgame before meeting Kate Bishop."},
+    "falcon": {"title": "The Falcon and the Winter Soldier", "year": 2021, "series": "Live action", "episodes": 6, "imdb": "tt9208876", "intro": "Follow Sam and Bucky’s history with Steve and his shield."},
+    "wandavision": {"title": "WandaVision", "year": 2021, "series": "Live action", "episodes": 9, "imdb": "tt9140560", "intro": "Follow Wanda and Vision from their introductions through the Avengers’ battle with Thanos."},
+    "monkey": {"title": "Hit-Monkey", "year": 2021, "series": "Animation", "episodes": 20, "imdb": "tt9811316", "start": "This assassin’s journey starts in Japan and needs no previous Marvel viewing."},
+    "whatif": {"title": "What If...?", "year": 2021, "series": "Animation", "episodes": 26, "imdb": "tt10168312", "intro": "Each story changes a familiar turning point. Peggy’s wartime story sets up the premiere."},
+    "spidey": {"title": "Spidey and His Amazing Friends", "year": 2021, "series": "Animation", "episodes": 114, "imdb": "tt10862280", "start": "Meet Peter, Gwen and Miles in a version of their world made for younger viewers."},
+    "modok": {"title": "M.O.D.O.K.", "year": 2021, "series": "Animation", "episodes": 10, "imdb": "tt9811118", "start": "Start with the villain’s family life and corporate troubles. This comedy has its own continuity."},
+    "meetspidey": {"title": "Meet Spidey and His Amazing Friends", "year": 2021, "series": "Shorts", "episodes": 52, "imdb": "tt29883287", "start": "These shorts introduce Team Spidey one hero at a time."},
+    "assembled": {"title": "Marvel Studios: Assembled", "year": 2021, "series": "Documentary", "episodes": 23, "imdb": "tt14094206", "start": "Choose the documentary for a movie or series you have already watched to avoid spoilers."},
+    "legends": {"title": "Marvel Studios: Legends", "year": 2021, "series": "Documentary", "episodes": 49, "imdb": "tt13650480", "start": "Choose a character recap before their next adventure. Recaps reveal earlier plot points."},
+    "helstrom": {"title": "Helstrom", "year": 2020, "series": "Live action", "episodes": 10, "imdb": "tt10266874", "start": "Meet the Helstrom siblings in their own supernatural mystery. Start with episode one."},
+    "battleworld": {"title": "Marvel Battleworld", "year": 2020, "series": "Shorts", "episodes": 12, "imdb": "tt12583300", "start": "Start with Mystery of the Thanostones and continue with Treachery at Twilight."},
+    "m616": {"title": "Marvel’s 616", "year": 2020, "series": "Documentary", "episodes": 8, "imdb": "tt10162586", "start": "Pick any episode to explore a different corner of Marvel’s creative history."},
+    "climate": {"title": "LEGO Marvel Avengers: Climate Conundrum", "year": 2020, "series": "Animation", "episodes": 4, "imdb": "tt13783758", "start": "Follow the LEGO Avengers through a four-part adventure about extreme weather."},
+    "bugle": {"title": "The Daily Bugle", "year": 2019, "series": "Shorts", "episodes": 29, "imdb": "tt15450042", "intro": "Watch the news reports from Peter’s world after his trip to Europe."},
+    "project": {"title": "Marvel’s Hero Project", "year": 2019, "series": "Documentary", "episodes": 20, "imdb": "tt10163846", "start": "Each episode follows a young person making a difference in their community."},
+    "cloak": {"title": "Cloak & Dagger", "year": 2018, "series": "Live action", "episodes": 20, "imdb": "tt5614844", "start": "Meet Tandy and Tyrone in New Orleans. Their shared origin begins here."},
+    "initiation": {"title": "Marvel Rising: Initiation", "year": 2018, "series": "Shorts", "episodes": 6, "imdb": "tt9073722", "start": "Meet Ghost-Spider and the young heroes before Marvel Rising: Secret Warriors."},
+    "runaways": {"title": "Runaways", "year": 2017, "series": "Live action", "episodes": 33, "imdb": "tt1236246", "start": "The teenagers discover what their parents have in common in this series. No earlier viewing is needed."},
+    "punishertv": {"title": "The Punisher", "year": 2017, "series": "Live action", "episodes": 26, "imdb": "tt5675620", "intro": "Frank Castle first crosses paths with Matt Murdock in the second season of Daredevil."},
+    "gifted": {"title": "The Gifted", "year": 2017, "series": "Live action", "episodes": 29, "imdb": "tt4396630", "start": "This family’s story takes place in its own version of the mutant world."},
+    "inhumans": {"title": "Inhumans", "year": 2017, "series": "Live action", "episodes": 8, "imdb": "tt4154858", "start": "Meet the royal family of Attilan. The series introduces their powers and politics from scratch."},
+    "defenders": {"title": "The Defenders", "year": 2017, "series": "Live action", "episodes": 8, "imdb": "tt4230076", "intro": "Meet the four street-level heroes in their own shows before they team up."},
+    "ironfist": {"title": "Iron Fist", "year": 2017, "series": "Live action", "episodes": 23, "imdb": "tt3322310", "start": "Danny Rand’s return to New York starts here. Other Defenders stories are optional."},
+    "legion": {"title": "Legion", "year": 2017, "series": "Live action", "episodes": 27, "imdb": "tt5114356", "start": "Enter David Haller’s world without a timeline guide. The series deliberately keeps you guessing."},
+    "spider17": {"title": "Marvel’s Spider-Man", "year": 2017, "series": "Animation", "episodes": 58, "imdb": "tt6135682", "start": "Start with Peter at Horizon High. Earlier animated Spider-Man series are separate."},
+    "futureavengers": {"title": "Marvel Future Avengers", "year": 2017, "series": "Animation", "episodes": 39, "imdb": "tt6591446", "start": "Meet Makoto and his friends as they learn what it takes to join the Avengers."},
+    "superadventures": {"title": "Marvel Super Hero Adventures", "year": 2017, "series": "Shorts", "episodes": 50, "imdb": "tt7726152", "start": "These short team-ups introduce a different hero alongside Spider-Man."},
+    "antshorts": {"title": "Ant-Man", "year": 2017, "series": "Shorts", "episodes": 6, "imdb": "tt7249258", "start": "Join Scott Lang for short adventures that play with scale."},
+    "rocket": {"title": "Rocket & Groot", "year": 2017, "series": "Shorts", "episodes": 12, "imdb": "tt6603254", "start": "Meet Rocket and Groot on their own in these animated shorts."},
+    "luke": {"title": "Luke Cage", "year": 2016, "series": "Live action", "episodes": 26, "imdb": "tt3322314", "intro": "Luke’s Harlem story stands on its own. His earlier encounters with Jessica Jones are optional."},
+    "slingshot": {"title": "Agents of S.H.I.E.L.D.: Slingshot", "year": 2016, "series": "Shorts", "episodes": 6, "imdb": "tt6313900", "intro": "Follow Elena Rodriguez on a side mission after meeting her in Agents of S.H.I.E.L.D."},
+    "funkos": {"title": "Marvel Funko Shorts", "year": 2016, "series": "Shorts", "episodes": 14, "imdb": "tt13802728", "start": "Pick any of these playful miniature adventures with familiar Marvel heroes."},
+    "video": {"title": "Marvel Ultimate Comics", "year": 2016, "series": "Shorts", "episodes": 4, "imdb": "tt6343290", "start": "Sample individual Marvel stories told through moving comic panels."},
+    "jessica": {"title": "Jessica Jones", "year": 2015, "series": "Live action", "episodes": 39, "imdb": "tt2357547", "start": "Meet Jessica through her work as a private investigator in New York."},
+    "daredeviltv": {"title": "Daredevil", "year": 2015, "series": "Live action", "episodes": 39, "imdb": "tt3322312", "start": "Matt’s first nights protecting Hell’s Kitchen are a fresh start. No earlier Daredevil adaptation is required."},
+    "carter": {"title": "Agent Carter", "year": 2015, "series": "Live action", "episodes": 18, "imdb": "tt3475734", "intro": "Meet Peggy during the war before her work at the Strategic Scientific Reserve."},
+    "guardians": {"title": "Guardians of the Galaxy", "year": 2015, "series": "Animation", "episodes": 79, "imdb": "tt4176370", "start": "The animated Guardians introduce their own adventures. Start here without following the film timeline."},
+    "whih": {"title": "WHIH Newsfront", "year": 2015, "series": "Shorts", "episodes": 10, "imdb": "tt5296048", "start": "Watch the first news reports before Ant-Man and the later ones before Civil War."},
+    "diskwars": {"title": "Marvel Disk Wars: The Avengers", "year": 2014, "series": "Animation", "episodes": 51, "imdb": "tt3644256", "start": "Meet the young partners who can bring the heroes out of their DISKs."},
+    "shield": {"title": "Agents of S.H.I.E.L.D.", "year": 2013, "series": "Live action", "episodes": 136, "imdb": "tt2364582", "intro": "Follow Coulson’s work with Earth’s heroes before joining his field team."},
+    "smash": {"title": "Hulk and the Agents of S.M.A.S.H.", "year": 2013, "series": "Animation", "episodes": 52, "imdb": "tt2455514", "start": "Join Hulk and his extended gamma family as they set out to change their public image."},
+    "assemble": {"title": "Avengers Assemble", "year": 2013, "series": "Animation", "episodes": 127, "imdb": "tt2455546", "start": "This animated Avengers lineup has its own adventures. The movies are optional."},
+    "ultimateweb": {"title": "Ultimate Spider-Man", "year": 2012, "series": "Animation", "episodes": 104, "imdb": "tt1722512", "start": "Peter’s training with S.H.I.E.L.D. begins here. No other Spider-Man series is required."},
+    "furyfiles": {"title": "Fury Files", "year": 2012, "series": "Shorts", "episodes": 21, "imdb": "tt12433310", "start": "Nick Fury’s short dossiers introduce heroes and villains one at a time."},
+    "animeblade": {"title": "Marvel Anime: Blade", "year": 2011, "series": "Animation", "episodes": 12, "imdb": "tt1988235", "start": "Follow Eric Brooks on a vampire hunt across Asia in a stand-alone anime story."},
+    "animex": {"title": "Marvel Anime: X-Men", "year": 2011, "series": "Animation", "episodes": 12, "imdb": "tt2070571", "start": "The X-Men travel to Japan in this independent anime adaptation."},
+    "animelogan": {"title": "Marvel Anime: Wolverine", "year": 2011, "series": "Animation", "episodes": 12, "imdb": "tt1847521", "start": "Logan’s search for Mariko begins in the first episode of this anime."},
+    "earth": {"title": "The Avengers: Earth’s Mightiest Heroes", "year": 2010, "series": "Animation", "episodes": 52, "imdb": "tt1626038", "start": "Start with the team’s origins and follow the villains who bring Earth’s heroes together."},
+    "animeiron": {"title": "Marvel Anime: Iron Man", "year": 2010, "series": "Animation", "episodes": 12, "imdb": "tt1707807", "start": "Follow Tony to Japan for a new project in this separate version of his story."},
+    "panthertv": {"title": "Black Panther", "year": 2010, "series": "Animation", "episodes": 6, "imdb": "tt1441105", "start": "Meet T’Challa through an animated adaptation of the comics, independent of the films."},
+    "squad": {"title": "The Super Hero Squad Show", "year": 2009, "series": "Animation", "episodes": 52, "imdb": "tt1388589", "start": "This lighthearted version of the heroes introduces its own race for the Infinity Fractals."},
+    "armored": {"title": "Iron Man: Armored Adventures", "year": 2009, "series": "Animation", "episodes": 52, "imdb": "tt0837143", "start": "Meet a teenage Tony Stark balancing school and the responsibilities of his armor."},
+    "wx": {"title": "Wolverine and the X-Men", "year": 2009, "series": "Animation", "episodes": 26, "imdb": "tt0772145", "start": "Logan must bring a scattered team together. This story starts in its own timeline."},
+    "whatthe": {"title": "Marvel Super Heroes: What The--?!", "year": 2009, "series": "Shorts", "episodes": 122, "imdb": "tt1754183", "backdrop": "squad", "start": "These stop-motion parodies poke fun at the lives of Marvel heroes between adventures."},
+    "spectacular": {"title": "The Spectacular Spider-Man", "year": 2008, "series": "Animation", "episodes": 26, "imdb": "tt0976192", "start": "Begin with Peter balancing high school, a new job and his life behind the mask."},
+    "bladetv": {"title": "Blade: The Series", "year": 2006, "series": "Live action", "episodes": 12, "imdb": "tt0823333", "start": "Meet Krista Starr as she enters Blade’s world. The earlier movies give extra context on vampire hunters."},
+    "greatest": {"title": "Fantastic Four: World’s Greatest Heroes", "year": 2006, "series": "Animation", "episodes": 26, "imdb": "tt0830298", "start": "This animated team has its own adventures in the Baxter Building."},
+    "mtv": {"title": "Spider-Man: The New Animated Series", "year": 2003, "series": "Animation", "episodes": 13, "imdb": "tt0290983", "start": "Peter, Harry and MJ head to college in an animated take on the early film era."},
+    "mutantx": {"title": "Mutant X", "year": 2001, "series": "Live action", "episodes": 66, "imdb": "tt0283203", "start": "This team of genetically altered humans has its own origin and continuity."},
+    "evolution": {"title": "X-Men: Evolution", "year": 2000, "series": "Animation", "episodes": 52, "imdb": "tt0247827", "start": "See familiar mutants discover their powers as teenagers in a separate continuity."},
+    "unitedtv": {"title": "The Avengers: United They Stand", "year": 1999, "series": "Animation", "episodes": 13, "imdb": "tt0203247", "start": "Meet a different Avengers lineup led by Hank Pym."},
+    "unlimited": {"title": "Spider-Man Unlimited", "year": 1999, "series": "Animation", "episodes": 13, "imdb": "tt0207120", "start": "Follow Peter to Counter-Earth. The earlier cartoon is optional."},
+    "silvertv": {"title": "Silver Surfer", "year": 1998, "series": "Animation", "episodes": 13, "imdb": "tt0203268", "start": "Start with Norrin Radd and the bargain that puts him in service to Galactus."},
+    "hulk96": {"title": "The Incredible Hulk", "year": 1996, "series": "Animation", "episodes": 21, "imdb": "tt0115215", "start": "Meet Bruce and his allies in this independent animated retelling."},
+    "spider94": {"title": "Spider-Man: The Animated Series", "year": 1994, "series": "Animation", "episodes": 65, "imdb": "tt0112175", "start": "Start with Peter investigating a mystery at the university. The series introduces its own rogues’ gallery."},
+    "four94": {"title": "Fantastic Four", "year": 1994, "series": "Animation", "episodes": 26, "imdb": "tt0187635", "start": "Follow the team’s comic-book origins and their first encounters with cosmic threats."},
+    "iron94": {"title": "Iron Man", "year": 1994, "series": "Animation", "episodes": 26, "imdb": "tt0115218", "start": "Meet Tony’s allies in Force Works and their adversary the Mandarin."},
+    "x92": {"title": "X-Men: The Animated Series", "year": 1992, "series": "Animation", "episodes": 76, "imdb": "tt0103584", "start": "Jubilee’s introduction to Xavier’s school is your starting point for the animated timeline."},
+    "hulk82": {"title": "The Incredible Hulk", "year": 1982, "series": "Animation", "episodes": 13, "imdb": "tt0083430", "start": "Join Bruce Banner in this self-contained animated series."},
+    "friends": {"title": "Spider-Man and His Amazing Friends", "year": 1981, "series": "Animation", "episodes": 24, "imdb": "tt0083481", "start": "Meet Spider-Man, Firestar and Iceman as roommates and crime-fighting partners."},
+    "spider81": {"title": "Spider-Man", "year": 1981, "series": "Animation", "episodes": 26, "imdb": "tt0081938", "start": "Start with Peter facing the villains of New York in this 1981 solo cartoon."},
+    "spiderwoman": {"title": "Spider-Woman", "year": 1979, "series": "Animation", "episodes": 16, "imdb": "tt0197911", "start": "Follow Jessica Drew’s adventures as a magazine editor and superhero."},
+    "japanspider": {"title": "Spider-Man", "year": 1978, "series": "Live action", "episodes": 41, "imdb": "tt0185116", "start": "Meet Takuya Yamashiro in Japan’s own take on the Spider-Man story."},
+    "newfour": {"title": "The New Fantastic Four", "year": 1978, "series": "Animation", "episodes": 13, "imdb": "tt0241100", "start": "This version of the Fantastic Four includes the robot H.E.R.B.I.E. on the team."},
+    "hulktv": {"title": "The Incredible Hulk", "year": 1977, "series": "Live action", "episodes": 80, "imdb": "tt0077031", "start": "Start with David Banner’s experiments and the accident that sends him on the run."},
+    "amazingtv": {"title": "The Amazing Spider-Man", "year": 1977, "series": "Live action", "episodes": 13, "imdb": "tt0076975", "start": "Meet the 1970s live-action Peter Parker. His story starts with the television pilot."},
+    "spideystories": {"title": "Spidey Super Stories", "year": 1974, "series": "Live action", "episodes": 29, "imdb": "tt27826524", "start": "These short stories from The Electric Company are designed to be watched on their own."},
+    "spider67": {"title": "Spider-Man", "year": 1967, "series": "Animation", "episodes": 52, "imdb": "tt0061301", "start": "Start with the original Spider-Man cartoon and its famous theme song."},
+    "four67": {"title": "Fantastic Four", "year": 1967, "series": "Animation", "episodes": 20, "imdb": "tt0061250", "start": "See the Fantastic Four’s first animated adventures, adapted from their early comics."},
+    "superheroes": {"title": "The Marvel Super Heroes", "year": 1966, "series": "Animation", "episodes": 65, "imdb": "tt0206474", "start": "Explore the early animated stories of Captain America, Iron Man, Thor, Hulk and Namor."}
+  },
+  "plans": {
+    "endgame": [
+      {"id": "avengers", "extra": true, "why": "See how the original six come together in New York."},
+      {"id": "civil", "why": "See why Tony Stark and Steve Rogers take opposite sides over who should oversee the Avengers."},
+      {"id": "infinity", "why": "Meet Thanos and follow the race for the Infinity Stones right up to the start of Endgame."}
+    ],
+    "dpw": [
+      {"id": "xmen", "extra": true, "why": "Meet Hugh Jackman’s Wolverine on his first day with the X-Men."},
+      {"id": "dp", "why": "Meet Wade Wilson, the people he loves and the voice behind the mask."},
+      {"id": "logan", "why": "See what an older Wolverine is willing to do for a young mutant named Laura."},
+      {"id": "dp2", "why": "Catch up with Wade’s makeshift family and his first brush with time travel."},
+      {"id": "loki", "extra": true, "why": "Learn how the TVA handles people who stray from their timeline."}
+    ],
+    "nwh": [
+      {"id": "spider", "extra": true, "why": "Get to know Peter Parker’s bond with the Osborn family."},
+      {"id": "spider2", "extra": true, "why": "Meet Otto Octavius and see why Peter looks up to him."},
+      {"id": "amazing", "extra": true, "why": "Explore another Peter Parker’s ties to Oscorp and Gwen Stacy."},
+      {"id": "home", "why": "Meet Peter’s classmates and see how he balances high school with being Spider-Man."},
+      {"id": "ffh", "why": "Follow Peter’s European trip through the credits for the direct setup to No Way Home."}
+    ],
+    "loki": [
+      {"id": "avengers", "why": "See Loki’s role in the Battle of New York and why the Tesseract matters."},
+      {"id": "endgame", "why": "Revisit New York from the perspective that sets the series in motion."}
+    ],
+    "dp2": [
+      {"id": "xmen", "extra": true, "why": "Get a feel for the mutant school that keeps trying to recruit Wade."},
+      {"id": "dp", "why": "Get to know Wade, Vanessa and the two X-Men who try to keep him in line."},
+      {"id": "logan", "extra": true, "why": "Watch Wolverine’s later years before Wade starts making jokes about them."}
+    ],
+    "ffh": [
+      {"id": "home", "why": "Meet Peter’s friends and see how Tony Stark becomes his mentor."},
+      {"id": "endgame", "why": "See how the Avengers’ latest mission changes the world Peter comes home to."}
+    ],
+    "doom": [
+      {"id":"xmen","teams":["X-Men"],"characters":["Professor X","Magneto","Wolverine","Cyclops","Jean Grey","Storm","Mystique","Rogue"],"why":"Start at Xavier’s school. Charles and Erik want to protect the same people, but disagree about whether humans can be trusted."},
+      {"id":"x2","teams":["X-Men"],"characters":["Nightcrawler","Professor X","Magneto","Mystique","Wolverine","Cyclops","Storm","Jean Grey","Rogue"],"why":"Meet Kurt Wagner and see why a common enemy might bring the X-Men and Magneto together."},
+      {"id":"four","teams":["Fantastic Four"],"characters":["Reed Richards","Sue Storm","Johnny Storm","Ben Grimm","Doctor Doom"],"why":"Compare an earlier Victor von Doom with Reed Richards. Their rivalry belongs to a separate film universe.","extra":true},
+      {"id":"laststand","teams":["X-Men"],"characters":["Beast","Professor X","Magneto","Mystique","Jean Grey","Wolverine","Cyclops","Storm","Rogue"],"why":"Watch Hank McCoy speak for mutants in government as a proposed cure divides the community.","extra":true},
+      {"id":"surfer","teams":["Fantastic Four"],"characters":["Reed Richards","Sue Storm","Johnny Storm","Ben Grimm","Doctor Doom","Silver Surfer"],"why":"See how the earlier Fantastic Four handle a cosmic threat when Victor offers his expertise.","extra":true},
+      {"id":"iron","teams":["Avengers"],"characters":["Iron Man","Pepper Potts","War Machine","Nick Fury"],"why":"Start with Tony Stark’s first suit and stay for Nick Fury’s pitch after the credits.","extra":true},
+      {"id":"incredible","teams":["Avengers"],"characters":["Hulk","Thunderbolt Ross","Betty Ross","Abomination"],"why":"Meet Bruce Banner and the general whose pursuit of the Hulk shapes his view of powered people.","extra":true},
+      {"id":"origins","teams":["X-Men"],"characters":["Wolverine","Gambit","Deadpool","Sabretooth","Cyclops"],"why":"Look for the first big-screen Gambit and an early take on Wade Wilson in Logan’s past.","extra":true},
+      {"id":"iron2","teams":["Avengers"],"characters":["Iron Man","War Machine","Black Widow","Nick Fury","Pepper Potts"],"why":"Meet Natasha Romanoff on assignment and see Rhodey step into the armor.","extra":true},
+      {"id":"thor","teams":["Avengers"],"characters":["Thor","Loki","Odin","Jane Foster","Heimdall","Hawkeye"],"why":"Get to know the brothers behind Asgard’s fight over who deserves the throne.","extra":true},
+      {"id":"firstclass","teams":["X-Men"],"characters":["Professor X","Magneto","Mystique","Beast"],"why":"Go back to Charles and Erik’s first mission together and see where Raven fits into their friendship.","extra":true},
+      {"id":"cap","teams":["Avengers","Thunderbolts"],"characters":["Captain America","Peggy Carter","Bucky Barnes","Red Skull"],"why":"Meet Steve before the shield and see why Bucky and Peggy matter so much to him."},
+      {"id":"avengers","teams":["Avengers"],"characters":["Captain America","Iron Man","Thor","Hulk","Black Widow","Hawkeye","Loki","Nick Fury"],"why":"Watch the original six try to work together when Loki brings a war to New York."},
+      {"id":"iron3","teams":["Avengers"],"characters":["Iron Man","War Machine","Pepper Potts","Trevor Slattery"],"why":"See how New York follows Tony home and remember the Mandarin name for Shang-Chi.","extra":true},
+      {"id":"wolverine","teams":["X-Men"],"characters":["Wolverine","Jean Grey","Professor X","Magneto"],"why":"Follow Logan to Japan and stay through the credits for a bridge to Days of Future Past.","extra":true},
+      {"id":"darkworld","teams":["Avengers"],"characters":["Thor","Loki","Jane Foster","Frigga","Odin","Heimdall"],"why":"Pay attention to Frigga and the trust Thor still places in his brother.","extra":true},
+      {"id":"winter","teams":["Avengers","Thunderbolts"],"characters":["Captain America","Bucky Barnes","Sam Wilson","Black Widow","Nick Fury","Peggy Carter"],"why":"Meet Sam Wilson on a morning run and learn what the Winter Soldier means to Steve.","extra":true},
+      {"id":"days","teams":["X-Men","Multiverse"],"characters":["Professor X","Magneto","Mystique","Wolverine","Beast","Storm","Quicksilver","Kitty Pryde"],"why":"Follow Logan between two generations of X-Men and keep track of what each Xavier knows.","extra":true},
+      {"id":"gotg","teams":["Guardians"],"characters":["Star-Lord","Gamora","Rocket","Groot","Drax","Nebula","Thanos"],"why":"Meet the space crew and see how a single Infinity Stone can put an entire planet at risk.","extra":true},
+      {"id":"ultron","teams":["Avengers"],"characters":["Iron Man","Captain America","Thor","Hulk","Black Widow","Hawkeye","Vision","Wanda Maximoff","Quicksilver","Sam Wilson","War Machine"],"why":"Meet Wanda and Vision and see why Tony wants a defense system that can act without the team.","extra":true},
+      {"id":"ant","teams":["Avengers"],"characters":["Ant-Man","Cassie Lang","Wasp","Hank Pym","Sam Wilson"],"why":"Meet Scott Lang through his daughter Cassie and learn how far a Pym suit can shrink.","extra":true},
+      {"id":"four15","teams":["Fantastic Four","Multiverse"],"characters":["Reed Richards","Sue Storm","Johnny Storm","Ben Grimm","Doctor Doom"],"why":"Compare another self-contained version of Victor and Reed, this time as collaborators on a dimensional gateway.","extra":true},
+      {"id":"dp","teams":["X-Men"],"characters":["Deadpool","Colossus","Negasonic Teenage Warhead","Vanessa"],"why":"Meet the Wade Wilson who would rather make fun of the X-Men than join them.","extra":true},
+      {"id":"civil","teams":["Avengers","Thunderbolts","Wakanda & Talokan"],"characters":["Captain America","Iron Man","Bucky Barnes","Sam Wilson","Black Panther","Spider-Man","Ant-Man","Black Widow","Wanda Maximoff","Vision","Hawkeye","War Machine","Thunderbolt Ross"],"why":"See how Bucky pulls Steve and Tony apart as T’Challa and Peter Parker enter the picture.","extra":true},
+      {"id":"apocalypse","teams":["X-Men"],"characters":["Professor X","Magneto","Mystique","Beast","Nightcrawler","Cyclops","Jean Grey","Storm","Quicksilver"],"why":"Meet younger versions of Scott, Jean, Kurt and Ororo as Xavier trains a new class.","extra":true},
+      {"id":"strange","teams":["Avengers","Multiverse"],"characters":["Doctor Strange","Wong","Ancient One"],"why":"Learn the difference between bending space and manipulating time alongside Stephen Strange.","extra":true},
+      {"id":"logan","teams":["X-Men"],"characters":["Wolverine","Professor X","X-23"],"why":"Spend time with an older Logan and Charles before meeting Laura. Remember their bond for Deadpool & Wolverine.","extra":true},
+      {"id":"gotg2","teams":["Guardians"],"characters":["Star-Lord","Gamora","Rocket","Groot","Drax","Nebula","Mantis","Yondu"],"why":"Look past the sibling rivalry between Gamora and Nebula to see what growing up with Thanos cost them.","extra":true},
+      {"id":"home","teams":["Avengers"],"characters":["Spider-Man","Iron Man","Happy Hogan","May Parker","MJ"],"why":"See the Avengers through Peter’s eyes as he tries to earn Tony’s trust.","extra":true},
+      {"id":"ragnarok","teams":["Avengers"],"characters":["Thor","Loki","Hulk","Valkyrie","Heimdall","Korg","Odin","Doctor Strange"],"why":"Meet Valkyrie and follow Thor’s shift from protecting a throne to protecting a people.","extra":true},
+      {"id":"panther","teams":["Wakanda & Talokan","Avengers"],"characters":["Black Panther","Shuri","M’Baku","Okoye","Nakia","Ramonda","Bucky Barnes"],"why":"Get to know Shuri’s lab, M’Baku’s mountain tribe and the debate over Wakanda’s place in the world.","extra":true},
+      {"id":"infinity","teams":["Avengers","Guardians","Wakanda & Talokan"],"characters":["Thor","Captain America","Iron Man","Hulk","Black Widow","Black Panther","Shuri","Okoye","M’Baku","Bucky Barnes","Sam Wilson","Loki","Doctor Strange","Wong","Spider-Man","Vision","Wanda Maximoff","War Machine","Star-Lord","Rocket","Groot","Gamora","Nebula","Drax","Mantis","Thanos"],"why":"Follow the fight for the Infinity Stones from space to Wakanda. Watch this directly before Endgame on a short run."},
+      {"id":"dp2","teams":["X-Men","Multiverse"],"characters":["Deadpool","Cable","Domino","Colossus","Negasonic Teenage Warhead","Vanessa"],"why":"Pay attention to Cable’s time device and the people Wade would risk everything to protect.","extra":true},
+      {"id":"wasp","teams":["Avengers","Thunderbolts"],"characters":["Ant-Man","Wasp","Cassie Lang","Ghost","Hank Pym","Janet van Dyne"],"why":"Meet Ava Starr and find out how the Quantum Realm affects people beyond the Pym family.","extra":true},
+      {"id":"carol","teams":["Avengers"],"characters":["Captain Marvel","Nick Fury","Maria Rambeau","Monica Rambeau"],"why":"Discover why Fury puts his faith in Carol Danvers and meet the Rambeau family.","extra":true},
+      {"id":"endgame","teams":["Avengers","Guardians","Wakanda & Talokan","Multiverse"],"characters":["Captain America","Iron Man","Thor","Hulk","Black Widow","Hawkeye","Ant-Man","Cassie Lang","Nebula","Rocket","War Machine","Captain Marvel","Sam Wilson","Bucky Barnes","Peggy Carter","Loki","Thanos","Black Panther","Shuri","Doctor Strange","Spider-Man","Wanda Maximoff","Valkyrie"],"why":"The key crossroads for Steve, Thor and the Avengers. Listen closely to the rules of time travel."},
+      {"id":"phoenix","teams":["X-Men"],"characters":["Jean Grey","Professor X","Magneto","Cyclops","Mystique","Beast","Storm","Nightcrawler","Quicksilver"],"why":"See how the younger X-Men respond when one of their closest friends becomes their biggest concern.","extra":true},
+      {"id":"ffh","teams":["Avengers"],"characters":["Spider-Man","Nick Fury","MJ","Happy Hogan","Mysterio"],"why":"Watch Peter navigate the expectations that come with being an Avenger after Endgame.","extra":true},
+      {"id":"mutants","teams":["X-Men"],"characters":["Magik","Mirage","Wolfsbane","Cannonball","Sunspot"],"why":"Take a detour to meet young mutants learning about their abilities far from Xavier’s school.","extra":true},
+      {"id":"widow","teams":["Avengers","Thunderbolts"],"characters":["Black Widow","Yelena Belova","Red Guardian","Melina Vostokoff","Taskmaster"],"why":"Meet Yelena and Alexei through Natasha’s unconventional family reunion.","extra":true},
+      {"id":"shang","teams":["Avengers"],"characters":["Shang-Chi","Wenwu","Xialing","Katy","Wong","Hulk","Captain Marvel"],"why":"Learn the history of the Ten Rings and stay for the conversation about their mysterious signal."},
+      {"id":"eternals","teams":["Avengers"],"characters":["Sersi","Ikaris","Thena","Tiamut"],"why":"Watch for the Celestial in the Indian Ocean. Its location matters again in Brave New World.","extra":true},
+      {"id":"nwh","teams":["Avengers","Multiverse"],"characters":["Spider-Man","Doctor Strange","Wong","MJ","Green Goblin","Doctor Octopus"],"why":"See what happens when different versions of a hero share a world and a name."},
+      {"id":"madness","teams":["Multiverse","Avengers","X-Men","Fantastic Four"],"characters":["Doctor Strange","Wanda Maximoff","America Chavez","Wong","Professor X","Reed Richards","Peggy Carter"],"why":"Learn what an incursion is and why crossing between realities can endanger both worlds."},
+      {"id":"love","teams":["Avengers","Guardians"],"characters":["Thor","Jane Foster","Valkyrie","Korg","Love","Star-Lord","Rocket","Groot"],"why":"Catch up with Thor after Endgame and see how his idea of family changes.","extra":true},
+      {"id":"wakanda","teams":["Wakanda & Talokan","Thunderbolts"],"characters":["Shuri","Namor","Namora","Attuma","M’Baku","Okoye","Nakia","Ramonda","Ironheart","Valentina"],"why":"Meet Namor and the people of Talokan. Notice what his hidden kingdom has in common with Shuri’s."},
+      {"id":"quantum","teams":["Avengers","Multiverse"],"characters":["Ant-Man","Wasp","Cassie Lang","Janet van Dyne","Hank Pym","Kang"],"why":"Follow Cassie’s experiments into the Quantum Realm and learn why Janet fears its history.","extra":true},
+      {"id":"gotg3","teams":["Guardians"],"characters":["Rocket","Star-Lord","Groot","Nebula","Gamora","Drax","Mantis","Adam Warlock"],"why":"Trace Rocket’s past and catch up with the team that fought alongside Thor.","extra":true},
+      {"id":"marvels","teams":["Avengers","Multiverse","X-Men"],"characters":["Captain Marvel","Monica Rambeau","Ms. Marvel","Nick Fury","Beast","Maria Rambeau"],"why":"Follow Monica’s work on a rift between realities and stay through the credits for a mutant connection.","extra":true},
+      {"id":"dpw","teams":["X-Men","Multiverse"],"characters":["Deadpool","Wolverine","Gambit","X-23","Blade","Elektra","Johnny Storm","Cassandra Nova","TVA"],"why":"Meet another Gambit and see how the TVA handles people from different branches of time."},
+      {"id":"brave","teams":["Avengers"],"characters":["Sam Wilson","Joaquin Torres","Thunderbolt Ross","Isaiah Bradley","Bucky Barnes"],"why":"See how Sam leads with the shield and why Joaquin Torres is flying beside him."},
+      {"id":"bolts","teams":["Thunderbolts","Avengers"],"characters":["Yelena Belova","Bucky Barnes","Red Guardian","Ghost","John Walker","Bob","Valentina","Taskmaster"],"why":"Learn what brings Yelena, Bucky and the others together. Stay until the very end for the next team connection."},
+      {"id":"firststeps","teams":["Fantastic Four","Multiverse"],"characters":["Reed Richards","Sue Storm","Johnny Storm","Ben Grimm","Franklin Richards","Silver Surfer","Galactus","Doctor Doom"],"why":"Meet Marvel’s First Family on their own Earth. Keep watching through the credits for a clue about Doom."},
+      {"id":"brandnew","teams":["Avengers"],"characters":["Spider-Man","Hulk","Punisher"],"why":"Return to street-level New York and catch up with Peter Parker after No Way Home.","extra":true}
+    ],
+    "brandnew": [
+      {"id": "home", "why": "Meet Peter’s school friends and see how he balances hero work with everyday life.", "extra": true},
+      {"id": "ffh", "why": "Follow Peter and his classmates through Europe and stay through the credits.", "extra": true},
+      {"id": "nwh", "why": "See where Peter’s last adventure leaves him and what it means for his life in New York."}
+    ],
+    "kill": [],
+    "firststeps": [],
+    "bolts": [
+      {"id": "winter", "why": "Follow Steve and Natasha as they investigate S.H.I.E.L.D. and encounter the Winter Soldier.", "extra": true},
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances.", "extra": true},
+      {"id": "widow", "why": "Meet Yelena, Alexei and the other agents connected to Natasha’s past."}
+    ],
+    "brave": [
+      {"id": "incredible", "why": "Meet Bruce Banner, Betty Ross and the general determined to capture the Hulk.", "extra": true},
+      {"id": "winter", "why": "Follow Steve and Natasha as they investigate S.H.I.E.L.D. and encounter the Winter Soldier."},
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team."}
+    ],
+    "kraven": [],
+    "venom3": [
+      {"id": "venom", "why": "See how Eddie Brock meets the symbiote and why they need each other."},
+      {"id": "venom2", "why": "Catch up with Eddie and Venom as they negotiate how to share one body."}
+    ],
+    "web": [],
+    "marvels": [
+      {"id": "carol", "why": "See how Carol meets the Rambeau family and gets involved in the Kree–Skrull conflict."},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team.", "extra": true}
+    ],
+    "across": [
+      {"id": "into", "why": "Meet Miles Morales and learn how different versions of Spider-Man can cross paths."}
+    ],
+    "gotg3": [
+      {"id": "gotg", "why": "Meet the Guardians and see what brings five unlikely partners together on Xandar."},
+      {"id": "gotg2", "why": "Explore Peter Quill’s family history and the rivalry between Gamora and Nebula."},
+      {"id": "infinity", "why": "See why Thanos is searching for the Infinity Stones and how the Avengers respond.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team."},
+      {"id": "holiday", "why": "Catch up with the Guardians on Knowhere and learn more about Mantis and Peter.", "extra": true}
+    ],
+    "quantum": [
+      {"id": "ant", "why": "Get to know Scott Lang, the Pym family and the limits of the shrinking suit."},
+      {"id": "wasp", "why": "See Hope and Scott test the technology that makes the Quantum Realm accessible."},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team.", "extra": true}
+    ],
+    "wakanda": [
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances.", "extra": true},
+      {"id": "panther", "why": "Meet T’Challa’s family and learn how Wakanda chooses a ruler."},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team.", "extra": true}
+    ],
+    "love": [
+      {"id": "thor", "why": "Meet the royal family of Asgard and learn why Thor and Loki compete for their father’s approval.", "extra": true},
+      {"id": "darkworld", "why": "Catch up on Jane Foster’s research and the uneasy alliance between Thor and Loki.", "extra": true},
+      {"id": "ragnarok", "why": "Follow Thor and Hulk to Sakaar and meet Valkyrie before the next Asgardian adventure."},
+      {"id": "infinity", "why": "See why Thanos is searching for the Infinity Stones and how the Avengers respond.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team."}
+    ],
+    "madness": [
+      {"id": "strange", "why": "Learn how Stephen Strange trains in the mystic arts and what the sorcerers protect."},
+      {"id": "infinity", "why": "See why Thanos is searching for the Infinity Stones and how the Avengers respond.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team."},
+      {"id": "nwh", "why": "See where Peter’s last adventure leaves him and what it means for his life in New York.", "extra": true}
+    ],
+    "morbius": [],
+    "wolf": [],
+    "holiday": [
+      {"id": "gotg", "why": "Meet the Guardians and see what brings five unlikely partners together on Xandar."},
+      {"id": "gotg2", "why": "Explore Peter Quill’s family history and the rivalry between Gamora and Nebula.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team."}
+    ],
+    "eternals": [
+      {"id": "infinity", "why": "See why Thanos is searching for the Infinity Stones and how the Avengers respond.", "extra": true},
+      {"id": "endgame", "why": "Follow the Avengers’ response to Thanos and see how it changes the team.", "extra": true}
+    ],
+    "venom2": [
+      {"id": "venom", "why": "See how Eddie Brock meets the symbiote and why they need each other."}
+    ],
+    "shang": [
+      {"id": "iron3", "why": "Get the background on the Mandarin broadcasts and the name of the Ten Rings.", "extra": true}
+    ],
+    "widow": [
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York.", "extra": true},
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances."}
+    ],
+    "mutants": [],
+    "phoenix": [
+      {"id": "firstclass", "why": "Meet the younger Charles and Erik and see how their friendship begins."},
+      {"id": "days", "why": "Follow two generations of mutants and learn how their timelines connect.", "extra": true},
+      {"id": "apocalypse", "why": "Get to know the younger Jean Grey and her classmates at Xavier’s school."}
+    ],
+    "carol": [],
+    "into": [],
+    "venom": [],
+    "wasp": [
+      {"id": "ant", "why": "Get to know Scott Lang, the Pym family and the limits of the shrinking suit."},
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances."}
+    ],
+    "panther": [
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances.", "extra": true}
+    ],
+    "rising": [],
+    "infinity": [
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York.", "extra": true},
+      {"id": "gotg", "why": "Meet the Guardians and see what brings five unlikely partners together on Xandar."},
+      {"id": "ultron", "why": "Meet Wanda and Vision and see why the Avengers’ actions come under scrutiny."},
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances."},
+      {"id": "strange", "why": "Learn how Stephen Strange trains in the mystic arts and what the sorcerers protect.", "extra": true},
+      {"id": "ragnarok", "why": "Follow Thor and Hulk to Sakaar and meet Valkyrie before the next Asgardian adventure."},
+      {"id": "panther", "why": "Meet T’Challa’s family and learn how Wakanda chooses a ruler.", "extra": true}
+    ],
+    "ragnarok": [
+      {"id": "thor", "why": "Meet the royal family of Asgard and learn why Thor and Loki compete for their father’s approval."},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York.", "extra": true},
+      {"id": "darkworld", "why": "Catch up on Jane Foster’s research and the uneasy alliance between Thor and Loki."},
+      {"id": "ultron", "why": "Meet Wanda and Vision and see why the Avengers’ actions come under scrutiny.", "extra": true}
+    ],
+    "gotg2": [
+      {"id": "gotg", "why": "Meet the Guardians and see what brings five unlikely partners together on Xandar."}
+    ],
+    "logan": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree.", "extra": true},
+      {"id": "wolverine", "why": "See how Logan’s ties to Japan test his feelings about living forever.", "extra": true},
+      {"id": "days", "why": "Follow two generations of mutants and learn how their timelines connect.", "extra": true}
+    ],
+    "home": [
+      {"id": "civil", "why": "Learn why the Sokovia Accords divide the Avengers and how the split affects their alliances.", "extra": true}
+    ],
+    "strange": [],
+    "apocalypse": [
+      {"id": "firstclass", "why": "Meet the younger Charles and Erik and see how their friendship begins."},
+      {"id": "days", "why": "Follow two generations of mutants and learn how their timelines connect."}
+    ],
+    "monsters": [],
+    "civil": [
+      {"id": "iron", "why": "Meet Tony Stark and see what makes him rethink the weapons his company builds.", "extra": true},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York.", "extra": true},
+      {"id": "winter", "why": "Follow Steve and Natasha as they investigate S.H.I.E.L.D. and encounter the Winter Soldier."},
+      {"id": "ultron", "why": "Meet Wanda and Vision and see why the Avengers’ actions come under scrutiny."}
+    ],
+    "dp": [],
+    "four15": [],
+    "ant": [],
+    "ultron": [
+      {"id": "iron", "why": "Meet Tony Stark and see what makes him rethink the weapons his company builds.", "extra": true},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York."},
+      {"id": "winter", "why": "Follow Steve and Natasha as they investigate S.H.I.E.L.D. and encounter the Winter Soldier.", "extra": true}
+    ],
+    "frost": [],
+    "gotg": [],
+    "days": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree."},
+      {"id": "x2", "why": "Explore Logan’s past and see how a threat to the school brings rival mutants together.", "extra": true},
+      {"id": "laststand", "why": "See how the proposed mutant cure affects Logan and the people closest to him.", "extra": true},
+      {"id": "firstclass", "why": "Meet the younger Charles and Erik and see how their friendship begins."},
+      {"id": "wolverine", "why": "See how Logan’s ties to Japan test his feelings about living forever.", "extra": true}
+    ],
+    "amazing2": [
+      {"id": "amazing", "why": "Meet Andrew Garfield’s Peter Parker and learn about his ties to Gwen Stacy and Oscorp."}
+    ],
+    "winter": [
+      {"id": "cap", "why": "See how Steve Rogers becomes a soldier and meet Bucky Barnes and Peggy Carter."},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York."}
+    ],
+    "confidential": [
+      {"id": "techno", "why": "Meet the anime versions of Black Widow and the Punisher in Tony Stark’s world.", "extra": true}
+    ],
+    "united": [
+      {"id": "heroes", "why": "See the animated Iron Man put his armour to work alongside the Hulk.", "extra": true}
+    ],
+    "darkworld": [
+      {"id": "thor", "why": "Meet the royal family of Asgard and learn why Thor and Loki compete for their father’s approval."},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York."}
+    ],
+    "wolverine": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree.", "extra": true},
+      {"id": "laststand", "why": "See how the proposed mutant cure affects Logan and the people closest to him."}
+    ],
+    "iron3": [
+      {"id": "iron", "why": "Meet Tony Stark and see what makes him rethink the weapons his company builds."},
+      {"id": "iron2", "why": "See how Rhodey, Natasha and S.H.I.E.L.D. enter Tony’s orbit.", "extra": true},
+      {"id": "avengers", "why": "Watch the original six learn to fight as a team during the Battle of New York."}
+    ],
+    "techno": [],
+    "heroes": [],
+    "avengers": [
+      {"id": "iron", "why": "Meet Tony Stark and see what makes him rethink the weapons his company builds."},
+      {"id": "incredible", "why": "Meet Bruce Banner, Betty Ross and the general determined to capture the Hulk.", "extra": true},
+      {"id": "iron2", "why": "See how Rhodey, Natasha and S.H.I.E.L.D. enter Tony’s orbit.", "extra": true},
+      {"id": "thor", "why": "Meet the royal family of Asgard and learn why Thor and Loki compete for their father’s approval."},
+      {"id": "cap", "why": "See how Steve Rogers becomes a soldier and meet Bucky Barnes and Peggy Carter."}
+    ],
+    "amazing": [],
+    "rider2": [
+      {"id": "rider", "why": "Find out how Johnny Blaze made his bargain and what it means to be the Rider."}
+    ],
+    "cap": [],
+    "firstclass": [],
+    "thor": [],
+    "asgard": [],
+    "iron2": [
+      {"id": "iron", "why": "Meet Tony Stark and see what makes him rethink the weapons his company builds."}
+    ],
+    "planet": [],
+    "origins": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree.", "extra": true},
+      {"id": "x2", "why": "Explore Logan’s past and see how a threat to the school brings rival mutants together.", "extra": true}
+    ],
+    "versus": [],
+    "warzone": [],
+    "incredible": [],
+    "iron": [],
+    "next": [
+      {"id": "ultimate", "why": "Meet the animated Avengers and see what it takes to assemble this version of the team.", "extra": true}
+    ],
+    "surfer": [
+      {"id": "four", "why": "Meet the four astronauts and see how their powers change their relationships."}
+    ],
+    "spider3": [
+      {"id": "spider", "why": "Meet Tobey Maguire’s Peter Parker, Mary Jane and the Osborn family."},
+      {"id": "spider2", "why": "Follow Peter’s struggle to balance his relationship with Mary Jane and his duty to New York."}
+    ],
+    "rider": [],
+    "invincible": [],
+    "sorcerer": [],
+    "laststand": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree."},
+      {"id": "x2", "why": "Explore Logan’s past and see how a threat to the school brings rival mutants together."}
+    ],
+    "ultimate": [],
+    "ultimate2": [
+      {"id": "ultimate", "why": "Meet the animated Avengers and see what it takes to assemble this version of the team."}
+    ],
+    "four": [],
+    "elektra": [
+      {"id": "daredevil", "why": "Meet Elektra Natchios and see her connection to Matt Murdock."}
+    ],
+    "manthing": [],
+    "blade3": [
+      {"id": "blade", "why": "Learn how Blade hunts vampires and how Whistler helps him manage his own thirst."},
+      {"id": "blade2", "why": "Meet Blade’s unlikely allies and learn how vampire factions operate."}
+    ],
+    "punisher": [],
+    "spider2": [
+      {"id": "spider", "why": "Meet Tobey Maguire’s Peter Parker, Mary Jane and the Osborn family."}
+    ],
+    "hulk": [],
+    "x2": [
+      {"id": "xmen", "why": "See how Logan finds Xavier’s school and why Xavier and Magneto disagree."}
+    ],
+    "daredevil": [],
+    "blade2": [
+      {"id": "blade", "why": "Learn how Blade hunts vampires and how Whistler helps him manage his own thirst."}
+    ],
+    "spider": [],
+    "xmen": [],
+    "blade": [],
+    "fury": [],
+    "generation": [],
+    "cap90": [],
+    "death": [
+      {"id": "returns", "why": "Catch up with David Banner’s search for a cure after the original television series.", "extra": true},
+      {"id": "trial", "why": "Follow David Banner’s life on the run and his efforts to control the Hulk."}
+    ],
+    "punisher89": [],
+    "trial": [
+      {"id": "returns", "why": "Catch up with David Banner’s search for a cure after the original television series.", "extra": true}
+    ],
+    "returns": [],
+    "howard": [],
+    "cap79": [],
+    "cap792": [
+      {"id": "cap79", "why": "Meet Steve Rogers and learn how the FLAG serum gives him his abilities."}
+    ],
+    "strange78": [],
+    "visionquest": [{"id": "avengers", "why": "Revisit the original Avengers and Tony’s work with JARVIS.", "extra": true}, {"id": "wandavision", "why": "Follow Vision and Wanda in Westview and look for the questions about identity.", "selection": "Season 1", "minutes": 363}],
+    "noir": [{"id": "across", "why": "Explore how different Spider heroes can inhabit entirely different worlds.", "extra": true}],
+    "wonderman": [{"id": "iron", "why": "Revisit the public persona of a superhero and the cameras surrounding Tony Stark.", "extra": true}],
+    "ironheart": [{"id": "wakanda", "why": "Meet Riri Williams and see how her engineering skills get Wakanda’s attention."}],
+    "bornagain": [{"id": "daredeviltv", "why": "Follow Matt’s first conflict with Wilson Fisk. Watch The Defenders between seasons two and three.", "selection": "Seasons 1–3", "minutes": 2100}, {"id": "hawkeye", "why": "Catch up with the New York underworld and the people connected to Fisk.", "extra": true, "selection": "Season 1", "minutes": 297}, {"id": "echo", "why": "Explore Maya’s complicated relationship with Fisk before his next chapter.", "extra": true, "selection": "Season 1", "minutes": 213}],
+    "zombies": [{"id": "whatif", "why": "Watch the original zombie storyline for the outbreak that sets up this world.", "selection": "S1 E5 · What If… Zombies?!", "minutes": 34}],
+    "eyes": [],
+    "ironfriends": [],
+    "friendly": [],
+    "meetiron": [],
+    "tails": [],
+    "agatha": [{"id": "wandavision", "why": "Start with Wanda’s neighbor Agnes and the secrets of Westview.", "selection": "Season 1", "minutes": 363}],
+    "echo": [{"id": "hawkeye", "why": "Meet Maya Lopez and the Tracksuit Mafia during Clint’s trip to New York.", "selection": "Season 1", "minutes": 297}],
+    "x97": [{"id": "x92", "why": "Catch up with Xavier’s team in the animated series that leads directly into this revival.", "selection": "Seasons 1–5", "minutes": 1564}],
+    "secretinvasion": [{"id": "carol", "why": "Meet Talos, the Skrulls and the younger Nick Fury."}, {"id": "ffh", "why": "Stay through the credits for an update on Fury’s unusual arrangements.", "extra": true}],
+    "moongirl": [],
+    "mpower": [],
+    "voices": [{"id": "wakanda", "why": "Hear the music in context before learning how the score came together."}],
+    "shehulk": [{"id": "ragnarok", "why": "See Bruce try to make sense of his time as the Hulk on Sakaar.", "extra": true}],
+    "msmarvel": [{"id": "avengers", "why": "See why the Avengers loom so large in Kamala’s imagination.", "extra": true}],
+    "moonknight": [],
+    "groot": [],
+    "hawkeye": [{"id": "ultron", "why": "Get to know Clint’s family away from the team.", "extra": true}, {"id": "endgame", "why": "Understand Clint’s time as Ronin and his friendship with Natasha."}, {"id": "widow", "why": "Meet Yelena and stay for the scene after the credits.", "extra": true}],
+    "falcon": [{"id": "winter", "why": "Meet Sam Wilson and see why Steve refuses to give up on Bucky."}, {"id": "civil", "why": "Watch Bucky and Sam learn to work together under pressure."}, {"id": "endgame", "why": "Follow Steve’s decision about who should carry the shield."}],
+    "wandavision": [{"id": "ultron", "why": "Meet Wanda and Vision during the Avengers’ fight against Ultron."}, {"id": "infinity", "why": "See how the Mind Stone puts Wanda and Vision’s relationship at risk."}, {"id": "endgame", "why": "Find out where the Avengers’ battle with Thanos leaves Wanda."}],
+    "monkey": [],
+    "whatif": [{"id": "cap", "why": "Meet Peggy Carter and Steve Rogers before the premiere changes their story.", "extra": true}],
+    "spidey": [],
+    "modok": [],
+    "meetspidey": [],
+    "assembled": [],
+    "legends": [],
+    "helstrom": [],
+    "battleworld": [],
+    "m616": [],
+    "climate": [],
+    "bugle": [{"id": "ffh", "why": "Stay for the mid-credits broadcast that changes Peter’s public life."}],
+    "project": [],
+    "cloak": [],
+    "initiation": [],
+    "runaways": [],
+    "punishertv": [{"id": "daredeviltv", "why": "Meet Frank Castle in Hell’s Kitchen before following his own story.", "selection": "Season 2", "minutes": 712}],
+    "gifted": [],
+    "inhumans": [],
+    "defenders": [{"id": "daredeviltv", "why": "Meet Matt, Elektra and the Hand before the crossover.", "selection": "Seasons 1–2", "minutes": 1424}, {"id": "jessica", "why": "Meet the investigator behind Alias Investigations and her connection to Luke.", "selection": "Season 1", "minutes": 698}, {"id": "luke", "why": "Explore Luke’s ties to Harlem and the people he protects.", "selection": "Season 1", "minutes": 704}, {"id": "ironfist", "why": "Learn why Danny Rand takes the threat of the Hand so personally.", "selection": "Season 1", "minutes": 726}],
+    "ironfist": [],
+    "legion": [],
+    "spider17": [],
+    "futureavengers": [],
+    "superadventures": [],
+    "antshorts": [],
+    "rocket": [],
+    "luke": [{"id": "jessica", "why": "Meet Luke at his bar in Hell’s Kitchen before he heads to Harlem.", "extra": true, "selection": "Season 1", "minutes": 698}],
+    "slingshot": [{"id": "shield", "why": "Follow Coulson’s team through Elena’s introduction before this short mission.", "selection": "Seasons 1–3", "minutes": 2860}],
+    "funkos": [],
+    "video": [],
+    "jessica": [],
+    "daredeviltv": [],
+    "carter": [{"id": "cap", "why": "Follow Peggy Carter’s wartime service and her partnership with Steve."}],
+    "guardians": [],
+    "whih": [],
+    "diskwars": [],
+    "shield": [{"id": "avengers", "why": "Meet Phil Coulson and see what happens to him in New York."}],
+    "smash": [],
+    "assemble": [],
+    "ultimateweb": [],
+    "furyfiles": [],
+    "animeblade": [],
+    "animex": [],
+    "animelogan": [],
+    "earth": [],
+    "animeiron": [],
+    "panthertv": [],
+    "squad": [],
+    "armored": [],
+    "wx": [],
+    "whatthe": [],
+    "spectacular": [],
+    "bladetv": [],
+    "greatest": [],
+    "mtv": [],
+    "mutantx": [],
+    "evolution": [],
+    "unitedtv": [],
+    "unlimited": [],
+    "silvertv": [],
+    "hulk96": [],
+    "spider94": [],
+    "four94": [],
+    "iron94": [],
+    "x92": [],
+    "hulk82": [],
+    "friends": [],
+    "spider81": [],
+    "spiderwoman": [],
+    "japanspider": [],
+    "newfour": [],
+    "hulktv": [],
+    "amazingtv": [],
+    "spideystories": [],
+    "spider67": [],
+    "four67": [],
+    "superheroes": []
+  },
+  "trueBelievers": {
+    "endgame": [
+      {"id":"darkworld","why":"Pay attention to how Frigga talks to her sons. It’s an easy piece of Thor’s story to miss."},
+      {"id":"wasp","why":"Watch the rules of the Quantum Realm take shape, especially in the credits."}
+    ],
+    "dpw": [
+      {"id":"origins","why":"Catch Ryan Reynolds’ first turn as Wade Wilson opposite Hugh Jackman. Listen for what Wade jokes about years later."},
+      {"id":"blade","why":"Get familiar with Wesley Snipes’ delivery and the dry humour of Marvel’s original vampire hunter."}
+    ],
+    "nwh": [
+      {"id":"spider3","why":"Listen to how Peter talks about forgiveness when an old enemy comes back into his life."},
+      {"id":"amazing2","why":"Follow Max Dillon’s fascination with Spider-Man and remember how he gets his name."}
+    ],
+    "loki": [
+      {"id":"thor","why":"Look for the moment Loki starts questioning what being Odin’s son means."},
+      {"id":"darkworld","why":"Focus on Loki’s conversations with Frigga. They reveal a softer side of the trickster."}
+    ],
+    "dp2": [
+      {"id":"origins","why":"See what the first screen version of Wade does with a pair of swords. Keep it in mind through the credits."},
+      {"id":"apocalypse","why":"Get to know the younger students at Xavier’s school before Wade comes knocking."}
+    ],
+    "ffh": [
+      {"id":"civil","why":"Look at what Tony expects of Peter when he first visits Queens."},
+      {"id":"iron","why":"Watch how Tony handles the press. Peter inherits a very different relationship with the cameras."}
+    ],
+    "doom": [
+      {"id":"into","teams":["Multiverse"],"characters":["Spider-Man","Miles Morales","Spider-Gwen"],"why":"Watch Miles meet Spider-People from other worlds for an animated take on how variants can share a legacy."},
+      {"id":"loki","teams":["Multiverse","Avengers"],"characters":["Loki","Mobius","TVA"],"why":"Try the pilot to learn how the TVA defines a variant. Only this first episode counts toward your budget."}
+    ],
+    "brandnew": [
+      {"id":"incredible","why":"Take a closer look at how Bruce Banner tries to keep his biology from taking over his life."},
+      {"id":"civil","why":"Revisit Peter’s first conversation with Tony and listen to his own definition of responsibility."}
+    ],
+    "kill": [
+      {"id":"punisher89","why":"Compare Dolph Lundgren’s almost silent Frank Castle with Jon Bernthal’s much more vocal take."},
+      {"id":"warzone","why":"Watch how Ray Stevenson uses stillness to make Frank intimidating, even before the action starts."}
+    ],
+    "firststeps": [
+      {"id":"four","why":"Compare the way the 2005 team handles sudden celebrity, especially Johnny and Ben."},
+      {"id":"surfer","why":"See how an earlier Fantastic Four film imagined the scale of the Silver Surfer’s mission."}
+    ],
+    "bolts": [
+      {"id":"wasp","why":"Follow Ava Starr’s attempts to control her phasing and notice who actually tries to help her."},
+      {"id":"brave","why":"Look at what the government wants from Captain America and compare that with its idea of a superhero team."}
+    ],
+    "brave": [
+      {"id":"cap","why":"Watch how the first Captain America navigates the gap between being a symbol and being a soldier."},
+      {"id":"panther","why":"Get to know Wakanda’s approach to protecting a rare resource before a new international dispute."}
+    ],
+    "kraven": [
+      {"id":"amazing2","why":"Scan the equipment inside Oscorp’s special projects division for a familiar animal motif."},
+      {"id":"panther","why":"Compare the ritual behind T’Challa’s enhanced senses with Sergei’s very different idea of a hunter."}
+    ],
+    "venom3": [
+      {"id":"nwh","why":"Stay through the first credits scene for a brief detour involving Eddie and a bartender."},
+      {"id":"spider3","why":"See how a different Eddie Brock reacts to the symbiote before revisiting Tom Hardy’s partnership."}
+    ],
+    "web": [
+      {"id":"spider","why":"Look at how much of Peter’s moral compass comes from the people who raised him."},
+      {"id":"across","why":"Follow the web imagery that connects different Spider heroes and compare it with Cassandra’s visions."}
+    ],
+    "marvels": [
+      {"id":"shang","why":"Stay through the credits to see how Carol helps investigate a mysterious signal."},
+      {"id":"gotg","why":"Meet the Kree leadership and see how their long war influences the rest of the galaxy."}
+    ],
+    "across": [
+      {"id":"amazing","why":"Watch how Peter moves when he’s still learning to swing. Look for echoes in the animated Spider heroes."},
+      {"id":"spider","why":"Listen for the language of responsibility that keeps turning up across different Spider stories."}
+    ],
+    "gotg3": [
+      {"id":"love","why":"Catch the Guardians on the road with Thor and look at how Quill handles another leader on board."},
+      {"id":"avengers","why":"Watch how the Chitauri receive orders for an early glimpse of the force behind Gamora’s upbringing."}
+    ],
+    "quantum": [
+      {"id":"civil","why":"See Scott push the limits of his suit at the airport before he starts testing scale in the other direction."},
+      {"id":"loki","why":"Listen to the TVA’s explanation of branching timelines for a head start on the multiverse vocabulary."}
+    ],
+    "wakanda": [
+      {"id":"infinity","why":"Study the border defences and the way Wakanda opens its gates to outsiders."},
+      {"id":"iron","why":"Compare Tony’s first improvised suit with the engineering choices of a new generation of inventors."}
+    ],
+    "love": [
+      {"id":"gotg","why":"Look at how the Guardians use music to hold a team of misfits together before Thor joins their orbit."},
+      {"id":"gotg2","why":"Pay attention to how the film distinguishes a god’s power from a parent’s responsibilities."}
+    ],
+    "madness": [
+      {"id":"ultron","why":"Meet Wanda before she fully understands her powers. Notice what she can make other people see."},
+      {"id":"loki","why":"Compare the TVA’s rules for alternate selves with the sorcerers’ understanding of other universes."}
+    ],
+    "morbius": [
+      {"id":"blade","why":"Compare Blade’s methods for controlling his thirst with Michael Morbius’s medical approach."},
+      {"id":"home","why":"Look closely at Adrian Toomes’ tools and motivations, then stay for the Morbius credits."}
+    ],
+    "wolf": [
+      {"id":"manthing","why":"Meet Marvel’s swamp creature in an earlier horror adaptation and compare how much sympathy each version earns."},
+      {"id":"blade","why":"Compare Blade’s vampire hunting gear with the weapons on display at Bloodstone Manor."}
+    ],
+    "holiday": [
+      {"id":"love","why":"Catch the Guardians’ travels with Thor and see how Quill’s crew is getting along."},
+      {"id":"infinity","why":"Watch how Peter Quill describes Earth’s pop culture to people who have never been there."}
+    ],
+    "eternals": [
+      {"id":"gotg","why":"Study the Collector’s footage of a Celestial to get a sense of the scale of these beings."},
+      {"id":"gotg2","why":"Listen to how Ego explains his origins. Compare his account of the Celestials with the one the Eternals know."}
+    ],
+    "venom2": [
+      {"id":"spider3","why":"Compare the way a symbiote amplifies Peter’s worst instincts with Eddie’s ongoing negotiations."},
+      {"id":"blade2","why":"See how another Marvel monster movie designs a more dangerous relative of its original creature."}
+    ],
+    "shang": [
+      {"id":"iron","why":"Watch for the Ten Rings insignia during Tony’s captivity and compare it with Wenwu’s organisation."},
+      {"id":"incredible","why":"Meet Emil Blonsky and see what makes him so eager to test his strength."}
+    ],
+    "widow": [
+      {"id":"iron2","why":"Notice how much Natasha learns while everyone around her thinks she’s an assistant."},
+      {"id":"winter","why":"Watch Natasha switch identities and weigh how much of her past to share with Steve."}
+    ],
+    "mutants": [
+      {"id":"logan","why":"Look for the language used to describe mutant children in medical files and research facilities."},
+      {"id":"days","why":"Watch how the X-Men films turn fear of mutant powers into a justification for confinement."}
+    ],
+    "phoenix": [
+      {"id":"laststand","why":"Compare the older cast’s approach to Jean’s powers with the younger team’s. These are alternate tellings."},
+      {"id":"x2","why":"Look for small changes in Jean’s control of her abilities during the museum visit."}
+    ],
+    "carol": [
+      {"id":"gotg","why":"See Ronan and Korath in another chapter of Kree history before meeting them in the 1990s."},
+      {"id":"cap","why":"Follow the blue cube through its World War II story and notice who studies it."}
+    ],
+    "into": [
+      {"id":"spider","why":"Keep an eye out for the upside-down kiss and Peter’s earliest attempts at web-swinging."},
+      {"id":"spider2","why":"Remember the train sequence and the physical effort Peter puts into stopping it."}
+    ],
+    "venom": [
+      {"id":"spider3","why":"Compare Topher Grace’s version of Eddie Brock and the way his suit moves with its host."},
+      {"id":"amazing","why":"Look at how another scientist’s attempt to heal people turns into a body-horror story."}
+    ],
+    "wasp": [
+      {"id":"iron2","why":"Look for Howard Stark’s legacy in the technology that Tony inherits. Hank Pym has his own view of that history."},
+      {"id":"strange","why":"Compare the dimensions Stephen sees during training with the visual language of the Quantum Realm."}
+    ],
+    "panther": [
+      {"id":"ultron","why":"Listen for Ulysses Klaue’s story about vibranium and look at the mark on his neck."},
+      {"id":"cap","why":"Notice how Howard Stark describes the metal in Steve’s shield long before Wakanda opens its doors."}
+    ],
+    "rising": [
+      {"id":"into","why":"Compare how Gwen Stacy finds her place on two different teams of young heroes."},
+      {"id":"amazing","why":"Watch how a young Spider hero handles a secret identity at school before meeting Ghost-Spider."}
+    ],
+    "infinity": [
+      {"id":"cap","why":"Track the cube from a wartime research project to a prize that attracts attention far beyond Earth."},
+      {"id":"darkworld","why":"Stay through the credits to hear why keeping powerful relics together worries the Asgardians."}
+    ],
+    "ragnarok": [
+      {"id":"planet","why":"Meet the animated gladiators of Sakaar and see which parts of Hulk’s arena story get remixed for Thor."},
+      {"id":"incredible","why":"Revisit Bruce’s attempts to keep the Hulk quiet before seeing what happens when Hulk has room to speak."}
+    ],
+    "gotg2": [
+      {"id":"darkworld","why":"Stay through the credits for an early glimpse of the Collector’s strange corner of the galaxy."},
+      {"id":"avengers","why":"Trace the connection between the Chitauri and the powers operating behind the scenes in space."}
+    ],
+    "logan": [
+      {"id":"x2","why":"Watch how Logan protects the students at the mansion and how he reacts to reminders of the lab."},
+      {"id":"origins","why":"Compare the way Logan’s body is treated as a weapon with his determination to protect the next generation."}
+    ],
+    "home": [
+      {"id":"avengers","why":"Study the wreckage left on New York’s streets. Someone has to clean up after the Avengers."},
+      {"id":"iron3","why":"See how Tony acts around a technically gifted kid who keeps asking questions."}
+    ],
+    "strange": [
+      {"id":"sorcerer","why":"Compare the animated version of Stephen’s first lessons with the way the live-action film depicts magic."},
+      {"id":"strange78","why":"See how television tackled the astral plane decades before the folding cityscapes of the MCU."}
+    ],
+    "apocalypse": [
+      {"id":"x2","why":"Watch Nightcrawler navigate the White House, then compare the younger Kurt’s control of teleportation."},
+      {"id":"xmen","why":"Look at how Storm and Cyclops work as teachers before seeing them as students."}
+    ],
+    "monsters": [
+      {"id":"sorcerer","why":"Meet an animated Stephen Strange and learn how he deals with threats that ignore the physical world."},
+      {"id":"versus","why":"Compare what happens when a magical opponent tries to separate Hulk from Bruce."}
+    ],
+    "civil": [
+      {"id":"cap","why":"Revisit Steve and Bucky’s friendship before either of them had a uniform."},
+      {"id":"ant","why":"Meet Scott Lang’s crew and see what he can do when the odds are wildly against him."}
+    ],
+    "dp": [
+      {"id":"origins","why":"Listen to Ryan Reynolds’ earlier version of Wade Wilson and take note of what happens to his trademark chatter."},
+      {"id":"x2","why":"Look for Colossus helping students escape the mansion before he takes on a mentoring role."}
+    ],
+    "four15": [
+      {"id":"four","why":"Compare the older film’s space mission with this team’s experiment in dimensional travel."},
+      {"id":"surfer","why":"Watch how Ben and Johnny use humour to deal with their powers in the earlier continuity."}
+    ],
+    "ant": [
+      {"id":"winter","why":"Follow the changes at S.H.I.E.L.D. that put Hank Pym’s distrust of big institutions in context."},
+      {"id":"ultron","why":"Look closely at the Avengers’ new facilities before Scott goes on a very small mission."}
+    ],
+    "ultron": [
+      {"id":"iron3","why":"Watch Tony build suit after suit to keep the people he loves safe. That instinct matters here."},
+      {"id":"thor","why":"Pay attention to the wording of the enchantment Odin puts on Thor’s hammer."}
+    ],
+    "frost": [
+      {"id":"thor","why":"Meet Loki and listen to how he talks about living in Thor’s shadow."},
+      {"id":"asgard","why":"See the brothers on a childhood adventure before watching them clash over a holiday mission."}
+    ],
+    "gotg": [
+      {"id":"darkworld","why":"Look for the Collector in the credits and take stock of the oddities around him."},
+      {"id":"avengers","why":"Pay attention to who provides Loki with an army and what they want in return."}
+    ],
+    "days": [
+      {"id":"origins","why":"Compare the different versions of Logan’s past and see which details about his claws change."},
+      {"id":"generation","why":"See a 1990s take on Xavier’s school before jumping between two eras of mutant history."}
+    ],
+    "amazing2": [
+      {"id":"spider","why":"Compare the two versions of the Osborn family and the pressure each Harry feels from his father."},
+      {"id":"spider2","why":"Watch how another scientist becomes a public threat after a demonstration goes wrong."}
+    ],
+    "winter": [
+      {"id":"iron2","why":"Follow Natasha’s first undercover assignment in the MCU and compare how she earns Steve’s trust."},
+      {"id":"fury","why":"Meet David Hasselhoff’s Nick Fury for a different take on the director’s relationship with S.H.I.E.L.D."}
+    ],
+    "confidential": [
+      {"id":"punisher","why":"Get a feel for Frank Castle’s private war before watching him work alongside a trained spy."},
+      {"id":"iron2","why":"Compare Natasha’s live-action undercover technique with the anime version’s approach."}
+    ],
+    "united": [
+      {"id":"ultimate","why":"See an earlier animated version of Steve taking command of a team that includes Tony."},
+      {"id":"invincible","why":"Compare the way an animated Tony solves an armour problem when he has to work alone."}
+    ],
+    "darkworld": [
+      {"id":"cap","why":"Track the first cosmic relic introduced on Earth and compare its containment with the Aether’s."},
+      {"id":"asgard","why":"Watch Thor and Loki as young adventurers for a different angle on their uneasy partnership."}
+    ],
+    "wolverine": [
+      {"id":"x2","why":"Notice how Logan reacts to the lab at Alkali Lake before he faces another chapter of his past."},
+      {"id":"origins","why":"Watch Logan face the cost of a long life before he travels to Japan."}
+    ],
+    "iron3": [
+      {"id":"incredible","why":"Watch how the military tries to turn a medical experiment into a weapon."},
+      {"id":"invincible","why":"Compare the animated Mandarin mythology with the way Tony encounters the name on television."}
+    ],
+    "techno": [
+      {"id":"invincible","why":"See how an earlier animated Iron Man balances engineering with supernatural threats."},
+      {"id":"iron2","why":"Watch Tony and Rhodey argue over who should control the armour."}
+    ],
+    "heroes": [
+      {"id":"avengers","why":"Follow Tony and Bruce’s conversations in the lab before watching their animated counterparts team up."},
+      {"id":"planet","why":"See how Hulk handles unfamiliar technology and hostile surroundings without Tony around."}
+    ],
+    "avengers": [
+      {"id":"ultimate","why":"Compare the animated team’s first mission with Nick Fury’s live-action recruitment strategy."},
+      {"id":"fury","why":"See what a S.H.I.E.L.D. operation looked like on TV before Samuel L. Jackson took the reins."}
+    ],
+    "amazing": [
+      {"id":"spider","why":"Compare Peter’s first experiments with webbing, especially the difference between biology and engineering."},
+      {"id":"spider2","why":"Watch Peter try to build a friendship with a scientist whose research he admires."}
+    ],
+    "rider2": [
+      {"id":"blade","why":"Compare how two supernatural antiheroes turn the very thing they fear into a weapon."},
+      {"id":"strange","why":"Compare the risks Stephen Strange and Johnny Blaze take when bargaining with supernatural forces."}
+    ],
+    "cap": [
+      {"id":"cap90","why":"Compare two versions of Steve’s wartime mission and how each approaches the Red Skull."},
+      {"id":"cap79","why":"Meet the motorcycle-riding Steve Rogers of 1970s TV and look closely at the design of his shield."}
+    ],
+    "firstclass": [
+      {"id":"xmen","why":"Listen to the chess conversations between the older Charles and Erik for clues to their long friendship."},
+      {"id":"generation","why":"Compare two very different versions of Emma Frost and her place among young mutants."}
+    ],
+    "thor": [
+      {"id":"returns","why":"Watch Thor’s early live-action meeting with the Hulk and compare the way he enters our world."},
+      {"id":"asgard","why":"Explore an animated version of Thor’s younger years, when he and Loki still sought adventure together."}
+    ],
+    "asgard": [
+      {"id":"thor","why":"Compare how an older Thor handles the same temptation to prove himself through battle."},
+      {"id":"versus","why":"See how the animated defenders of Asgard work together when the realm is under attack."}
+    ],
+    "iron2": [
+      {"id":"incredible","why":"Stay for Tony’s conversation with General Ross and listen for the beginnings of a bigger project."},
+      {"id":"invincible","why":"Compare Tony’s relationship with his father and the company in an alternate animated origin."}
+    ],
+    "planet": [
+      {"id":"versus","why":"Compare Hulk’s speech and fighting style when he faces Wolverine and Thor on familiar ground."},
+      {"id":"incredible","why":"Look at how often Bruce has to flee on Earth before watching Hulk find a place on another world."}
+    ],
+    "origins": [
+      {"id":"laststand","why":"Watch how Logan treats the younger mutants at Xavier’s school before revisiting his own years as a recruit."},
+      {"id":"versus","why":"See another version of Weapon X and listen to how the animated Deadpool talks during a fight."}
+    ],
+    "versus": [
+      {"id":"x2","why":"Look for the facility that haunts Logan’s memories before following Wolverine back into the woods."},
+      {"id":"returns","why":"Compare the animated brawl with the rough-and-tumble first TV meeting of Hulk and Thor."}
+    ],
+    "warzone": [
+      {"id":"punisher","why":"Compare Thomas Jane’s more personal interpretation of Frank with Ray Stevenson’s street-level campaign."},
+      {"id":"punisher89","why":"Watch how the earliest screen version communicates Frank’s identity without the familiar chest emblem."}
+    ],
+    "incredible": [
+      {"id":"hulk","why":"Compare the two takes on Bruce’s transformation, especially how each film visualises his anger."},
+      {"id":"returns","why":"Meet David Banner, the TV incarnation whose lonely travels helped shape the film’s opening mood."}
+    ],
+    "iron": [
+      {"id":"invincible","why":"Compare the two versions of Tony’s first suit and how much of its design comes from necessity."},
+      {"id":"fury","why":"See a pre-MCU take on S.H.I.E.L.D. and pay close attention to the organisation’s initials."}
+    ],
+    "next": [
+      {"id":"ultimate2","why":"Look at how the adult Avengers pull together under pressure before the next generation takes centre stage."},
+      {"id":"invincible","why":"Get to know an animated Tony Stark before seeing him in a very different role as a mentor."}
+    ],
+    "surfer": [
+      {"id":"x2","why":"Compare how two superhero teams handle a powerful stranger who appears to be working for someone else."},
+      {"id":"hulk","why":"Watch how another scientist wrestles with a body he can’t change back at will, then look for the parallels with Ben."}
+    ],
+    "spider3": [
+      {"id":"blade","why":"Compare the way Blade manages his darker instincts with the way Peter responds to newfound power."},
+      {"id":"hulk","why":"Watch how a change in strength affects a hero’s closest relationships when anger takes over."}
+    ],
+    "rider": [
+      {"id":"blade","why":"Notice how Blade uses leather, vehicles and a very distinctive silhouette to make a monster into a hero."},
+      {"id":"manthing","why":"Compare Marvel’s swamp horror with the supernatural imagery of the Ghost Rider’s curse."}
+    ],
+    "invincible": [
+      {"id":"ultimate","why":"See how animated Tony behaves inside a team before looking at his first steps as a solo hero."},
+      {"id":"four","why":"Compare two wealthy scientists’ approaches to a project that puts their friends at risk."}
+    ],
+    "sorcerer": [
+      {"id":"strange78","why":"Look at the way the TV film represents the astral world without modern animation."},
+      {"id":"invincible","why":"See what happens when another animated Marvel hero trained in science encounters ancient magic."}
+    ],
+    "laststand": [
+      {"id":"generation","why":"Look for the contrast between two screen versions of Jubilee and the schools that train young mutants."},
+      {"id":"hulk","why":"Compare how scientists frame a cure when their subject’s powers are part of their identity."}
+    ],
+    "ultimate": [
+      {"id":"cap90","why":"See an earlier version of Steve waking up in an unfamiliar era before the animated team recruits him."},
+      {"id":"fury","why":"Compare how two versions of Nick Fury get reluctant agents to work together."}
+    ],
+    "ultimate2": [
+      {"id":"four","why":"Look at how a team’s family ties affect who gets to make decisions in a crisis."},
+      {"id":"cap90","why":"Watch Steve adjust to the modern world in an earlier take on his return to duty."}
+    ],
+    "four": [
+      {"id":"hulk","why":"Compare Ben Grimm’s struggle with his changed appearance to another scientist’s unwanted transformation."},
+      {"id":"xmen","why":"Look at how differently two Marvel teams deal with public attention and fear."}
+    ],
+    "elektra": [
+      {"id":"blade2","why":"Compare how two solitary fighters handle an uneasy alliance with a secretive group."},
+      {"id":"punisher","why":"Watch how another Marvel vigilante tries to keep grief out of a professional killing mission."}
+    ],
+    "manthing": [
+      {"id":"wolf","why":"Watch a different group of hunters track a creature through the grounds of Bloodstone Manor."},
+      {"id":"hulk","why":"Watch how the camera reveals a towering green figure through the eyes of people hunting him."}
+    ],
+    "blade3": [
+      {"id":"wolf","why":"Compare the Bloodstone family’s hunting traditions with the way the Nightstalkers work together."},
+      {"id":"punisher","why":"Compare the two antiheroes’ arsenals and how they plan around enemies with much larger numbers."}
+    ],
+    "punisher": [
+      {"id":"punisher89","why":"Look for the differences between the two Franks, from the skull motif to the way they speak about family."},
+      {"id":"daredevil","why":"Compare the lines Matt Murdock draws around vigilante justice with the ones Frank crosses."}
+    ],
+    "spider2": [
+      {"id":"daredevil","why":"Compare two New York heroes trying to keep a relationship alive while hiding injuries and secrets."},
+      {"id":"hulk","why":"Watch the lab scenes for another way to show the human cost of a scientific breakthrough."}
+    ],
+    "hulk": [
+      {"id":"trial","why":"See how Bill Bixby plays the fear of an approaching transformation with almost no special effects."},
+      {"id":"incredible","why":"Compare how two versions of Bruce Banner try to keep their anger in check."}
+    ],
+    "x2": [
+      {"id":"generation","why":"See how an earlier screen version of Xavier’s school handles a new student who doesn’t trust the adults."},
+      {"id":"fury","why":"Compare the chain of command inside S.H.I.E.L.D. with the way Stryker runs his operation."}
+    ],
+    "daredevil": [
+      {"id":"trial","why":"Meet the first live-action Matt Murdock and look at what he wears instead of the red suit."},
+      {"id":"spider","why":"Compare the sound and camera work each film uses to take you inside a hero’s heightened senses."}
+    ],
+    "blade2": [
+      {"id":"morbius","why":"Compare Michael Morbius’s search for a cure with the way Blade’s team studies a new strain of vampirism."},
+      {"id":"xmen","why":"Compare the way two groups of outsiders negotiate a temporary alliance with former enemies."}
+    ],
+    "spider": [
+      {"id":"xmen","why":"Watch how early Marvel films translate brightly coloured comic costumes into live action."},
+      {"id":"cap79","why":"Compare the stunt work behind a 1970s TV superhero with Peter’s first trips across the skyline."}
+    ],
+    "xmen": [
+      {"id":"generation","why":"Visit an earlier screen version of Xavier’s school and compare its take on mutant adolescence."},
+      {"id":"blade","why":"Watch how another outsider with a healing ability reacts when a secret community asks him to take sides."}
+    ],
+    "blade": [
+      {"id":"rider","why":"Compare how Johnny Blaze and Blade use the powers they fear to hunt supernatural threats."},
+      {"id":"punisher89","why":"Compare two early Marvel antiheroes who rely on custom weapons and a single trusted ally."}
+    ],
+    "fury": [
+      {"id":"cap90","why":"Look at how an earlier Marvel film builds a globe-spanning spy story from wartime secrets."},
+      {"id":"trial","why":"Compare another TV adaptation’s attempt to bring a comic-book crime fighter into live action."}
+    ],
+    "generation": [
+      {"id":"trial","why":"Watch a different TV introduction to a hero who must hide his abilities in public."},
+      {"id":"cap90","why":"Compare the practical costumes and effects used to translate early Marvel heroes onto the screen."}
+    ],
+    "cap90": [
+      {"id":"cap79","why":"Compare the two Steve Rogers origin stories and look for the shield’s changing role."},
+      {"id":"cap792","why":"Watch the TV version in action to see how the motorcycle fills in for a super-soldier’s strength."}
+    ],
+    "death": [
+      {"id":"strange78","why":"Compare two TV doctors whose encounters with the extraordinary change their sense of duty."},
+      {"id":"hulk","why":"Compare how two versions of the Hulk handle the danger they pose to the people they love."}
+    ],
+    "punisher89": [
+      {"id":"fury","why":"Compare Dolph Lundgren’s single-minded vigilante with another hard-edged Marvel hero who works inside the system."},
+      {"id":"warzone","why":"See how a separate adaptation turns the same street-level mission into a highly stylised comic-book world."}
+    ],
+    "trial": [
+      {"id":"daredevil","why":"Compare the film version of Matt’s courtroom manner with his original TV appearance. Each tells its own story."},
+      {"id":"strange78","why":"See how another Marvel TV pilot introduces unusual powers through a working professional’s daily life."}
+    ],
+    "returns": [
+      {"id":"thor","why":"Compare the movie version of Thor’s relationship with his hammer to the TV version’s unusual link to a human."},
+      {"id":"versus","why":"See how animation changes the scale of a fight between Hulk and Thor."}
+    ],
+    "howard": [
+      {"id":"gotg","why":"Stay through the credits and look for a familiar face in the Collector’s museum."},
+      {"id":"gotg2","why":"Scan the crowd on Contraxia for a visitor from Duckworld."}
+    ],
+    "cap79": [
+      {"id":"strange78","why":"Compare how two late-1970s TV pilots bring an ordinary man into a world of secret powers."},
+      {"id":"cap90","why":"See a separate interpretation of Steve’s origin that brings back his World War II roots."}
+    ],
+    "cap792": [
+      {"id":"strange78","why":"Compare how another Marvel TV hero handles a threat that puts ordinary people in danger."},
+      {"id":"cap90","why":"Watch a different Steve Rogers take on a national threat with a very different shield."}
+    ],
+    "strange78": [
+      {"id":"sorcerer","why":"Compare the way animation depicts a sorcerer’s training with the practical effects of 1970s television."},
+      {"id":"strange","why":"Look for the changes in Stephen’s medical career and in the person who teaches him magic."}
+    ],
+    "visionquest": [{"id": "ultron", "why": "See why Tony’s work on artificial intelligence brings a new threat to the team."}, {"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}],
+    "noir": [{"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}, {"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}],
+    "wonderman": [{"id": "iron3", "why": "Watch Tony deal with the aftermath of New York and meet Trevor Slattery."}, {"id": "shang", "why": "Pay attention to Trevor Slattery and the history behind the Mandarin name."}],
+    "ironheart": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}],
+    "bornagain": [{"id": "daredevil", "why": "Compare Matt Murdock’s life in court with his nights on the streets in this earlier film."}, {"id": "nwh", "why": "Watch Peter deal with public scrutiny and the consequences of crossing universes."}],
+    "zombies": [{"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "eyes": [{"id": "panther", "why": "Explore Wakanda’s traditions through the people who stand beside T’Challa."}, {"id": "wakanda", "why": "Explore Wakanda’s relationship with the outside world and the people of Talokan."}],
+    "ironfriends": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}],
+    "friendly": [{"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}, {"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}],
+    "meetiron": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}],
+    "tails": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "ultron", "why": "See why Tony’s work on artificial intelligence brings a new threat to the team."}],
+    "agatha": [{"id": "madness", "why": "Follow Wanda and Strange across realities and watch for alternate versions of familiar heroes."}, {"id": "strange", "why": "Start with Stephen Strange’s first encounters with the mystic arts."}],
+    "echo": [{"id": "daredevil", "why": "Compare Matt Murdock’s life in court with his nights on the streets in this earlier film."}, {"id": "widow", "why": "Look at Natasha’s relationship with Yelena and the family behind the spy."}],
+    "x97": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "days", "why": "Compare two generations of X-Men as their timelines intersect."}],
+    "secretinvasion": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "winter", "why": "See how Steve and Natasha respond when they can no longer trust S.H.I.E.L.D."}],
+    "moongirl": [{"id": "iron", "why": "Compare Tony’s workshop with Lunella’s lab and watch how each inventor tests a new idea."}, {"id": "rising", "why": "Meet the young heroes who join forces under the Secret Warriors name."}],
+    "mpower": [{"id": "panther", "why": "Explore Wakanda’s traditions through the people who stand beside T’Challa."}, {"id": "widow", "why": "Look at Natasha’s relationship with Yelena and the family behind the spy."}],
+    "voices": [{"id": "panther", "why": "Explore Wakanda’s traditions through the people who stand beside T’Challa."}, {"id": "civil", "why": "Watch a disagreement about oversight divide the Avengers and their allies."}],
+    "shehulk": [{"id": "incredible", "why": "See the military pursuit of Bruce Banner and the origins of Abomination."}, {"id": "shang", "why": "Pay attention to Trevor Slattery and the history behind the Mandarin name."}],
+    "msmarvel": [{"id": "carol", "why": "Go back to the 1990s to meet a younger Nick Fury alongside Carol Danvers."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "moonknight": [{"id": "strange", "why": "Start with Stephen Strange’s first encounters with the mystic arts."}, {"id": "wolf", "why": "Explore the monster hunters and curses on Marvel’s supernatural side."}],
+    "groot": [{"id": "gotg", "why": "See how five unlikely allies become a spacefaring crew."}, {"id": "gotg2", "why": "Revisit Rocket’s role as a protector and Groot’s earliest adventures with the team."}],
+    "hawkeye": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "civil", "why": "Watch a disagreement about oversight divide the Avengers and their allies."}],
+    "falcon": [{"id": "cap", "why": "Meet Steve Rogers before the shield and Peggy Carter during the war."}, {"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}],
+    "wandavision": [{"id": "civil", "why": "Watch a disagreement about oversight divide the Avengers and their allies."}, {"id": "carol", "why": "Go back to the 1990s to meet a younger Nick Fury alongside Carol Danvers."}],
+    "monkey": [{"id": "wolverine", "why": "See how Logan’s history in Japan shapes his connection to Mariko."}, {"id": "dp", "why": "Compare the ways a masked mercenary uses comedy to tell a violent story."}],
+    "whatif": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "spidey": [{"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}, {"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}],
+    "modok": [{"id": "quantum", "why": "See how the MCU brings M.O.D.O.K. into the Quantum Realm."}, {"id": "iron3", "why": "Watch Tony deal with the aftermath of New York and meet Trevor Slattery."}],
+    "meetspidey": [{"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}, {"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}],
+    "assembled": [{"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}, {"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}],
+    "legends": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "helstrom": [{"id": "wolf", "why": "Explore the monster hunters and curses on Marvel’s supernatural side."}, {"id": "rider", "why": "See how a family bargain draws Johnny Blaze into the supernatural world."}],
+    "battleworld": [{"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "m616": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}],
+    "climate": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "thor", "why": "Visit Asgard and follow Thor and Loki’s early rivalry."}],
+    "bugle": [{"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}, {"id": "nwh", "why": "Watch Peter deal with public scrutiny and the consequences of crossing universes."}],
+    "project": [{"id": "cap", "why": "Meet Steve Rogers before the shield and Peggy Carter during the war."}, {"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}],
+    "cloak": [{"id": "strange", "why": "Start with Stephen Strange’s first encounters with the mystic arts."}, {"id": "rising", "why": "Meet the young heroes who join forces under the Secret Warriors name."}],
+    "initiation": [{"id": "rising", "why": "Meet the young heroes who join forces under the Secret Warriors name."}, {"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}],
+    "runaways": [{"id": "rising", "why": "Meet the young heroes who join forces under the Secret Warriors name."}, {"id": "mutants", "why": "Compare how two groups of teenagers decide which adults they can trust."}],
+    "punishertv": [{"id": "punisher", "why": "Compare another interpretation of Frank Castle’s origins and code of justice."}, {"id": "warzone", "why": "Compare another version of Frank Castle and his relentless pursuit of organized crime."}],
+    "gifted": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "days", "why": "Compare two generations of X-Men as their timelines intersect."}],
+    "inhumans": [{"id": "madness", "why": "Follow Wanda and Strange across realities and watch for alternate versions of familiar heroes."}, {"id": "eternals", "why": "Meet another secluded community with a long history and divided loyalties."}],
+    "defenders": [{"id": "daredevil", "why": "Compare Matt Murdock’s life in court with his nights on the streets in this earlier film."}, {"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}],
+    "ironfist": [{"id": "shang", "why": "Pay attention to Trevor Slattery and the history behind the Mandarin name."}, {"id": "strange", "why": "Start with Stephen Strange’s first encounters with the mystic arts."}],
+    "legion": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "firstclass", "why": "Follow the friendship between Charles and Erik before their visions for mutants diverge."}],
+    "spider17": [{"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}, {"id": "amazing", "why": "Compare a different version of Peter’s school days and his bond with Gwen."}],
+    "futureavengers": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "next", "why": "Meet the next generation of heroes growing up in the Avengers’ shadow."}],
+    "superadventures": [{"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}, {"id": "into", "why": "See Peter team up with Miles and try to teach him how to use his powers."}],
+    "antshorts": [{"id": "ant", "why": "Explore Scott Lang’s balancing act between fatherhood and hero work."}, {"id": "wasp", "why": "See how Hope and Scott put shrinking technology to work as partners."}],
+    "rocket": [{"id": "gotg", "why": "See how five unlikely allies become a spacefaring crew."}, {"id": "gotg2", "why": "Revisit Rocket’s role as a protector and Groot’s earliest adventures with the team."}],
+    "luke": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "panther", "why": "Explore Wakanda’s traditions through the people who stand beside T’Challa."}],
+    "slingshot": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "ultron", "why": "See why Tony’s work on artificial intelligence brings a new threat to the team."}],
+    "funkos": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "gotg", "why": "See how five unlikely allies become a spacefaring crew."}],
+    "video": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}],
+    "jessica": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "widow", "why": "Look at Natasha’s relationship with Yelena and the family behind the spy."}],
+    "daredeviltv": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "daredevil", "why": "Compare Matt Murdock’s life in court with his nights on the streets in this earlier film."}],
+    "carter": [{"id": "winter", "why": "See how Steve and Natasha respond when they can no longer trust S.H.I.E.L.D."}, {"id": "endgame", "why": "Follow the aftermath of the Infinity Stones and see how the Avengers deal with loss."}],
+    "guardians": [{"id": "gotg", "why": "See how five unlikely allies become a spacefaring crew."}, {"id": "gotg2", "why": "Revisit Rocket’s role as a protector and Groot’s earliest adventures with the team."}],
+    "whih": [{"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}, {"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}],
+    "diskwars": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "ultimate", "why": "Meet the Avengers in another animated continuity inspired by the Ultimate comics."}],
+    "shield": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "thor", "why": "Visit Asgard and follow Thor and Loki’s early rivalry."}],
+    "smash": [{"id": "incredible", "why": "See the military pursuit of Bruce Banner and the origins of Abomination."}, {"id": "planet", "why": "Watch Hulk take the lead when he is stranded far from Earth."}],
+    "assemble": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "ultron", "why": "See why Tony’s work on artificial intelligence brings a new threat to the team."}],
+    "ultimateweb": [{"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}, {"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}],
+    "furyfiles": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "carol", "why": "Go back to the 1990s to meet a younger Nick Fury alongside Carol Danvers."}],
+    "animeblade": [{"id": "blade", "why": "Explore the vampire underworld through Blade’s first big-screen adventure."}, {"id": "blade2", "why": "Watch Blade negotiate a temporary alliance with his usual enemies."}],
+    "animex": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "phoenix", "why": "See how another version of Xavier’s team handles Jean’s growing power."}],
+    "animelogan": [{"id": "wolverine", "why": "See how Logan’s history in Japan shapes his connection to Mariko."}, {"id": "origins", "why": "Explore an earlier take on Logan’s past and the Weapon X program."}],
+    "earth": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "ultimate", "why": "Meet the Avengers in another animated continuity inspired by the Ultimate comics."}],
+    "animeiron": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}],
+    "panthertv": [{"id": "panther", "why": "Explore Wakanda’s traditions through the people who stand beside T’Challa."}, {"id": "civil", "why": "Watch a disagreement about oversight divide the Avengers and their allies."}],
+    "squad": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "infinity", "why": "See how a single threat draws heroes from very different worlds into the same fight."}],
+    "armored": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron2", "why": "Get to know Rhodey and the risks of putting more people in powered armor."}],
+    "wx": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "logan", "why": "See how the responsibility of protecting younger mutants changes Logan."}],
+    "whatthe": [{"id": "avengers", "why": "Revisit the Battle of New York and the first time the original six fight together."}, {"id": "dp", "why": "Compare the ways a masked mercenary uses comedy to tell a violent story."}],
+    "spectacular": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "home", "why": "Watch Peter balance school, friendships and the pressure to prove himself."}],
+    "bladetv": [{"id": "blade", "why": "Explore the vampire underworld through Blade’s first big-screen adventure."}, {"id": "blade2", "why": "Watch Blade negotiate a temporary alliance with his usual enemies."}],
+    "greatest": [{"id": "four", "why": "See how an earlier version of the Fantastic Four copes with sudden fame."}, {"id": "firststeps", "why": "See the Fantastic Four work as a family on a retro-futuristic Earth."}],
+    "mtv": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "spider2", "why": "Follow Peter as his ordinary life and his responsibilities as Spider-Man collide."}],
+    "mutantx": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "mutants", "why": "Follow a different group of young mutants discovering how their abilities work."}],
+    "evolution": [{"id": "firstclass", "why": "Follow the friendship between Charles and Erik before their visions for mutants diverge."}, {"id": "apocalypse", "why": "Meet younger versions of Jean, Scott and Storm as they learn to work together."}],
+    "unitedtv": [{"id": "ant", "why": "Explore Scott Lang’s balancing act between fatherhood and hero work."}, {"id": "ultron", "why": "See why Tony’s work on artificial intelligence brings a new threat to the team."}],
+    "unlimited": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "venom", "why": "Meet the symbiote from Eddie Brock’s side of the story."}],
+    "silvertv": [{"id": "surfer", "why": "Meet the Silver Surfer in an earlier live-action version of his encounter with Earth."}, {"id": "firststeps", "why": "See the Fantastic Four work as a family on a retro-futuristic Earth."}],
+    "hulk96": [{"id": "incredible", "why": "See the military pursuit of Bruce Banner and the origins of Abomination."}, {"id": "hulk", "why": "Compare how Bruce’s childhood shapes his relationship with the Hulk."}],
+    "spider94": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "amazing", "why": "Compare a different version of Peter’s school days and his bond with Gwen."}],
+    "four94": [{"id": "four", "why": "See how an earlier version of the Fantastic Four copes with sudden fame."}, {"id": "surfer", "why": "Meet the Silver Surfer in an earlier live-action version of his encounter with Earth."}],
+    "iron94": [{"id": "iron", "why": "Compare the beginnings of Tony’s armor with the technology that follows it."}, {"id": "iron3", "why": "Watch Tony deal with the aftermath of New York and meet Trevor Slattery."}],
+    "x92": [{"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}, {"id": "firstclass", "why": "Follow the friendship between Charles and Erik before their visions for mutants diverge."}],
+    "hulk82": [{"id": "hulk", "why": "Compare how Bruce’s childhood shapes his relationship with the Hulk."}, {"id": "incredible", "why": "See the military pursuit of Bruce Banner and the origins of Abomination."}],
+    "friends": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "xmen", "why": "Visit Xavier’s school and compare the team’s early live-action lineup."}],
+    "spider81": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "amazing", "why": "Compare a different version of Peter’s school days and his bond with Gwen."}],
+    "spiderwoman": [{"id": "across", "why": "Look for different versions of the Spider heroes and their worlds."}, {"id": "rising", "why": "Meet the young heroes who join forces under the Secret Warriors name."}],
+    "japanspider": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}],
+    "newfour": [{"id": "four", "why": "See how an earlier version of the Fantastic Four copes with sudden fame."}, {"id": "firststeps", "why": "See the Fantastic Four work as a family on a retro-futuristic Earth."}],
+    "hulktv": [{"id": "hulk", "why": "Compare how Bruce’s childhood shapes his relationship with the Hulk."}, {"id": "incredible", "why": "See the military pursuit of Bruce Banner and the origins of Abomination."}],
+    "amazingtv": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "amazing", "why": "Compare a different version of Peter’s school days and his bond with Gwen."}],
+    "spideystories": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}],
+    "spider67": [{"id": "spider", "why": "Revisit Peter’s big-screen origin and the lesson he learns from Uncle Ben."}, {"id": "into", "why": "Compare several different people who take up the Spider-Man identity."}],
+    "four67": [{"id": "four", "why": "See how an earlier version of the Fantastic Four copes with sudden fame."}, {"id": "surfer", "why": "Meet the Silver Surfer in an earlier live-action version of his encounter with Earth."}],
+    "superheroes": [{"id": "cap", "why": "Meet Steve Rogers before the shield and Peggy Carter during the war."}, {"id": "thor", "why": "Visit Asgard and follow Thor and Loki’s early rivalry."}]
+  }
+}

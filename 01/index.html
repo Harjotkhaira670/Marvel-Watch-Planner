@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marvel Watch Planner</title>
+  <meta name="description" content="Pick a Marvel movie or episode and get a spoiler-free guide to what to watch first, what you can skip and how long it takes.">
+  <link rel="icon" href="assets/marvel.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Marvel Watch Planner home"><img src="assets/marvel.svg" alt="Marvel">Watch Planner</a>
+      <nav>
+        <button id="help" title="How it works"><span data-icon="help"></span>How it works</button>
+        <button id="reset" title="Reset planner" aria-haspopup="dialog" aria-controls="reset-dialog" disabled>
+          <span data-icon="reset"></span>Reset
+        </button>
+        <a id="saved" class="watch-action" href="#watchlist" title="My watchlist">
+          <span data-icon="bookmark"></span><span class="watch-label"><span>My </span>watchlist</span><span id="count"></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="welcome" aria-labelledby="welcome-title">
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/home-mobile.jpg">
+        <img src="assets/home-ensemble.jpg" width="1280" height="720" fetchpriority="high" alt="">
+      </picture>
+      <div class="wrap pitch">
+        <h1 id="welcome-title" tabindex="-1">Marvel, minus<br>the <span>homework.<svg viewBox="0 0 360 22" preserveAspectRatio="none" aria-hidden="true"><path d="M2 15Q134 -3 355 6L345 10L352 12Q164 8 5 21L15 17Z"/></svg></span></h1>
+        <p>Pick a movie or show. Get a spoiler-free guide to what to watch first, what you can skip and how long it’ll take.</p>
+        <button class="primary" id="browse">Choose a title <span data-icon="down"></span></button>
+      </div>
+    </section>
+    <section class="wrap library" aria-labelledby="library-title">
+      <div class="section-head">
+        <h2 id="library-title" tabindex="-1">What are you watching next?</h2>
+        <div class="filters" role="group" aria-label="Browse the library">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="movie" aria-pressed="false">Movies</button>
+          <button data-filter="show" aria-pressed="false">TV shows</button>
+          <button data-filter="rated" aria-pressed="false">Rated (IMDb)</button>
+          <div class="events">
+            <a class="doom-link" href="#plan/doom">
+              <svg class="doom-flames" viewBox="0 0 160 68" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="doom-fire" x2="0" y2="1">
+                    <stop stop-color="#00e65c"/>
+                    <stop offset=".42" stop-color="#26ff38"/>
+                    <stop offset=".76" stop-color="#acff43"/>
+                    <stop offset="1" stop-color="#efffd6"/>
+                  </linearGradient>
+                </defs>
+                <g fill="url(#doom-fire)">
+                  <path d="M12 56C2 49 9 42 2 34Q8 36 9 40C6 28 18 25 15 16Q21 20 18 28C24 26 25 20 24 17Q31 24 25 35L17 54Z"/>
+                  <path d="M18 34C21 24 33 23 29 12Q34 14 34 19C41 12 33 9 44 2C39 12 50 13 42 23Q49 22 51 14Q56 21 49 30Z"/>
+                  <path d="M43 31Q46 25 55 23C65 19 54 14 66 9Q62 13 67 17Q70 20 67 23C74 22 72 17 79 15Q75 19 80 23L86 31Z"/>
+                  <path d="M72 32C74 25 87 25 84 17Q90 19 89 23C99 17 88 13 103 5C96 14 108 16 101 23C110 21 106 16 115 13Q110 18 116 22L121 30Z"/>
+                  <path d="M104 33C108 25 118 27 120 18Q123 20 122 23C131 19 124 14 136 9C130 17 142 20 136 27Q142 26 143 20Q148 28 144 37Z"/>
+                  <path d="M135 37C151 30 139 24 154 17C146 26 157 29 152 39Q154 35 159 34C151 41 162 50 146 57Z"/>
+                </g>
+                <path fill="#e1ff9a" d="M8 45Q9 31 24 27Q29 26 32 21Q32 24 30 26Q38 24 39 16Q42 21 38 25L57 24Q62 23 64 17Q67 22 63 25L87 25Q96 24 98 17Q100 23 96 25L120 25Q130 24 131 19L134 26Q148 29 148 35L151 31L152 45Z"/>
+                <g fill="#caff66">
+                  <path d="M24 13Q21 10 26 7ZM76 12Q74 9 79 7ZM143 16Q141 13 144 10Z"/>
+                  <path d="M11 26Q7 23 10 20ZM55 16Q52 12 56 10ZM111 10Q109 8 114 4ZM151 14l2-4 1 2Z"/>
+                </g>
+              </svg>
+              <span class="doom-face"><span data-icon="doom"></span>DOOMSDAY</span>
+            </a>
+            <a class="future-link" href="#upcoming"><span data-icon="calendar"></span>UPCOMING</a>
+            <a class="roster-link heroes" href="#heroes"><span data-icon="heroes"></span>Heroes</a>
+            <a class="roster-link villains" href="#villains"><span data-icon="villains"></span>Villains</a>
+          </div>
+        </div>
+        <label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search titles" aria-label="Search by title or year"></label>
+      </div>
+      <p id="loading">Loading the catalog…</p>
+      <p id="results" role="status"></p>
+      <ul id="titles" class="poster-grid"></ul>
+    </section>
+  </main>
+  <main id="watchlist-page" aria-labelledby="watchlist-title" hidden>
+    <div class="collection-banner">
+      <div class="collection-art" aria-hidden="true">
+        <div><img data-art="winter" alt=""></div>
+        <div><img data-art="iron" alt=""></div>
+        <div><img data-art="nwh" alt=""></div>
+      </div>
+      <div class="wrap collection-intro">
+        <h1 id="watchlist-title" tabindex="-1">My <span>Watchlist</span></h1>
+        <p id="watchlist-summary"></p>
+        <a href="#library-title"><span data-icon="plus"></span>Browse library</a>
+      </div>
+    </div>
+    <section class="wrap doom-challenges" aria-label="Doomsday completion">
+      <a class="doom-banner" data-run="essential" href="#plan/doom"></a>
+      <a class="doom-banner" data-run="full" href="#plan/doom/full"></a>
+    </section>
+    <section class="wrap collection" aria-labelledby="collection-title">
+      <div class="section-head">
+        <h2 id="collection-title" tabindex="-1"></h2>
+        <div id="saved-filters" role="group" aria-label="Filter saved plans" hidden>
+          <button data-kind="all" aria-pressed="true">All</button>
+          <button data-kind="movie" aria-pressed="false">Movies</button>
+          <button data-kind="show" aria-pressed="false">TV shows</button>
+        </div>
+      </div>
+      <ul id="saved-plans"></ul>
+      <ul id="starter-titles" class="poster-grid" hidden></ul>
+    </section>
+  </main>
+  <main id="roster" aria-labelledby="roster-title" hidden>
+    <div class="wrap">
+      <div id="roster-mark" aria-hidden="true"></div>
+      <h1 id="roster-title" tabindex="-1"></h1>
+      <p>Coming soon</p>
+      <a href="#library-title"><span data-icon="right"></span>Back to library</a>
+    </div>
+  </main>
+  <main id="upcoming" class="fire" hidden>
+    <section class="hero" aria-labelledby="feature-title">
+      <img id="feature-art" alt="">
+      <div class="wrap hero-content">
+        <h1 id="feature-title" tabindex="-1">Avengers: <span>Secret Wars</span></h1>
+        <p id="premiere"></p>
+        <a class="feature-action" href="#plan/secretwars">Plan your watchlist <span data-icon="right"></span></a>
+      </div>
+    </section>
+    <section class="wrap schedule" aria-labelledby="upcoming-title">
+      <div class="section-head">
+        <h2 id="upcoming-title">Upcoming movies</h2>
+        <a href="#">Back to library <span data-icon="right"></span></a>
+      </div>
+      <p>Choose a movie to see what to watch first. Dates are for U.S. theaters and may change.</p>
+      <ul id="releases"></ul>
+      <small>Schedule checked December 18, 2026. Artwork from earlier films in each franchise.</small>
+    </section>
+  </main>
+  <main id="planner" hidden>
+    <section class="hero" aria-label="Your target">
+      <img id="backdrop" alt="">
+      <div class="wrap hero-content">
+        <h1 id="target" tabindex="-1"></h1>
+        <p id="meta"><span id="details"></span><a id="score" target="_blank" rel="noopener noreferrer"></a></p>
+        <div class="hero-actions">
+          <button id="change"><span data-icon="switch"></span>Change title</button>
+          <button id="mark-target" aria-pressed="false"><span data-icon="check"></span><span></span></button>
+          <a href="#upcoming" id="back-upcoming" hidden><span data-icon="calendar"></span>Upcoming movies</a>
+        </div>
+        <div id="completed-stamp" role="status"></div>
+      </div>
+    </section>
+    <div class="wrap workspace">
+      <aside aria-label="Plan summary">
+        <div class="budget-panel">
+          <h2><span data-icon="clock"></span><span id="budget-label">Time budget</span></h2>
+          <div class="stepper">
+            <button id="minus" aria-label="Subtract half an hour"><span data-icon="minus"></span></button>
+            <label><input id="hours" type="number" min="0" max="99" step="0.01" inputmode="decimal" aria-label="Time budget in hours"><span id="unit">hours</span></label>
+            <button id="plus" aria-label="Add half an hour"><span data-icon="plus"></span></button>
+          </div>
+          <div id="summary" aria-live="polite"></div>
+          <button id="save" class="primary watch-action"></button>
+          <p class="note">Budget covers the watchlist only.</p>
+        </div>
+        <div id="doom-live" hidden>
+          <div class="doom-banner" data-run="essential"></div>
+          <div class="doom-banner" data-run="full"></div>
+        </div>
+      </aside>
+      <section aria-labelledby="heading" class="watchlist">
+        <div class="section-head"><h2 id="heading">Your watchlist</h2><span id="progress"></span></div>
+        <p id="intro"></p>
+        <div id="doom-tools" hidden>
+          <div class="runs" role="group" aria-label="Choose your watchlist">
+            <button id="essentials">Essentials <small></small></button>
+            <button id="full-run"><span>Full run</span><small></small></button>
+          </div>
+          <div class="doom-filters">
+            <label class="search"><span data-icon="search"></span><input type="search" id="character" placeholder="Find a character or movie" aria-label="Find a character or movie"></label>
+            <select id="team" aria-label="Filter by team"><option value="">All teams</option></select>
+          </div>
+          <div id="filtered" hidden><span role="status"></span><button id="clear-doom">Clear filters</button></div>
+          <details id="series"><summary>Where does Loki fit in?</summary>
+            <p>After <em>Endgame</em>, watch both seasons of <em>Loki</em> to understand the TVA and branching timelines. For Sam and Bucky, add <em>The Falcon and the Winter Soldier</em> before <em>Brave New World</em>. These shows are separate from the movie totals.</p>
+          </details>
+        </div>
+        <ol id="list"></ol>
+        <section id="optional">
+          <h2>Optional extras</h2>
+          <ul id="options"></ul>
+        </section>
+        <section id="believers" aria-labelledby="believers-heading">
+          <h2 id="believers-heading"><span data-icon="comic"></span>True Believers</h2>
+          <p>For fans who love spotting callbacks and comparing different versions of a character. You can skip these and still follow the story.</p>
+          <ul id="fan-picks"></ul>
+        </section>
+        <div id="next" hidden></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>Unofficial fan project. Artwork via TMDB and <a href="https://www.tvmaze.com/">TVmaze</a>. Information courtesy of <a href="https://www.imdb.com/">IMDb</a>. Used with permission.</span> <a href="#">Home</a></footer>
+  <dialog aria-labelledby="dialog-title">
+    <div class="section-head"><h2 id="dialog-title"></h2><button aria-label="Close" id="close"><span data-icon="close"></span></button></div>
+    <div id="content"></div>
+  </dialog>
+  <dialog id="reset-dialog" role="alertdialog" aria-labelledby="reset-title" aria-describedby="reset-detail reset-warning">
+    <div class="reset-head">
+      <span data-icon="caution"></span>Caution
+      <span id="reset-step"></span>
+      <button id="close-reset" aria-label="Close"><span data-icon="close"></span></button>
+    </div>
+    <div aria-live="polite" aria-atomic="true">
+      <h2 id="reset-title"></h2>
+      <p id="reset-detail"></p>
+      <p id="reset-warning">This cannot be undone.</p>
+    </div>
+    <div class="reset-actions">
+      <button id="reset-yes" hidden>Yes, reset</button>
+      <button id="reset-cancel" autofocus>Cancel</button>
+      <button id="reset-confirm">Confirm <span data-icon="right"></span></button>
+    </div>
+  </dialog>
+  <div role="status" id="toast" hidden></div>
+  <script type="module" id="boot">
+    if (location.protocol === 'file:') {
+      location.replace('./Marvel Watch Planner.html' + location.hash);
+    } else {
+      import('./app.js').catch(() => {
+        document.getElementById('loading').textContent = 'Couldn’t start the planner. Reload the page or open Marvel Watch Planner.html from the project folder.';
+      });
+    }
+  </script>
+</body>
+</html>
