@@ -1,5 +1,9 @@
 # Marvel Watch Planner
 
+## [Launch the live website](https://harjotkhaira670.github.io/Marvel-Watch-Planner/)
+
+Try the planner in your browser. No installation required.
+
 **Work in progress.** Pick a Marvel title, set a time budget and get a spoiler-free watchlist. The planner saves checkmarks and time budgets in your browser. No sign-in or API key is needed.
 
 ## Quick start
